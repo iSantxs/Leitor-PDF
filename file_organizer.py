@@ -1,0 +1,145 @@
+"""
+Organização de arquivos PDF: renomeia e move para a pasta correta do setor.
+"""
+
+import re
+import shutil
+import logging
+from pathlib import Path
+from typing import Optional, Dict
+
+logger = logging.getLogger(__name__)
+
+MESES = [
+    "Janeiro", "Fevereiro", "Março", "Abril", "Maio", "Junho",
+    "Julho", "Agosto", "Setembro", "Outubro", "Novembro", "Dezembro"
+]
+
+def sanitizar(texto: str) -> str:
+    """Remove caracteres inválidos para nomes de arquivo/pasta no Windows."""
+    return re.sub(r'[\\/:*?"<>|]', "_", texto).strip()
+
+def _obter_ano_mes(data_str: str):
+    """Extrai ano e mês da string de data (DD-MM-AAAA ou DD-MM-AA)."""
+    try:
+        partes = data_str.split("-")
+        if len(partes) == 3:
+            mes = int(partes[1])
+            ano_str = partes[2]
+            ano = "20" + ano_str if len(ano_str) == 2 else ano_str
+            if 1 <= mes <= 12:
+                return ano, MESES[mes - 1]
+    except Exception:
+        pass
+    return "Desconhecido", "Desconhecido"
+
+def _obter_nome_extenso(setor_abrev: str, abreviacoes: dict) -> str:
+    """Retorna o nome completo associado a uma abreviação, se existir."""
+    for original, abrev in abreviacoes.items():
+        if abrev.lower() == setor_abrev.lower():
+            return original.upper()
+        # Fallback: if it was passed the original
+        if original.lower() == setor_abrev.lower():
+            return original.upper()
+    return setor_abrev.upper()
+
+def _obter_abreviacao(setor_extenso: str, abreviacoes: dict) -> str:
+    for original, abrev in abreviacoes.items():
+        if original.lower() == setor_extenso.lower():
+            return abrev
+    return setor_extenso
+
+def organizar_arquivo(
+    caminho_arquivo: str,
+    dados: Dict[str, Optional[str]],
+    config: dict,
+) -> Dict[str, object]:
+    
+    pasta_comprovantes = Path(config["pasta_comprovantes"])
+    pasta_erros_cfg = config.get("pasta_erros", "")
+    pasta_erros = (
+        Path(pasta_erros_cfg) if pasta_erros_cfg
+        else pasta_comprovantes / "__nao_identificados"
+    )
+    
+    codigo_pedido = dados.get("codigo_pedido")
+    setor_lido = dados.get("setor")
+    data = dados.get("data")
+
+    # -----------------------------------------------------------------------
+    # Verifica campos obrigatórios
+    # -----------------------------------------------------------------------
+    campos_faltando = []
+    if not codigo_pedido: campos_faltando.append("Código do Pedido")
+    if not setor_lido: campos_faltando.append("Setor")
+    if not data: campos_faltando.append("Data")
+
+    if campos_faltando:
+        pasta_erros.mkdir(parents=True, exist_ok=True)
+        destino = _nome_unico(pasta_erros / Path(caminho_arquivo).name)
+        shutil.move(caminho_arquivo, destino)
+        msg = f"⚠ Campos não identificados: {', '.join(campos_faltando)} → movido para erros"
+        logger.warning(f"{Path(caminho_arquivo).name}: {msg}")
+        return {
+            "sucesso": False,
+            "destino": str(destino),
+            "mensagem": msg,
+            "campos_faltando": campos_faltando,
+        }
+
+    abreviacoes = config.get("abreviacoes_setor", {})
+    
+    # Lógica para Etiquetagem Especial
+    if setor_lido == "ETIQUETAGEM":
+        # Formato: ETQ (NOME COLABORADOR) (DATA dd/mm/yy).pdf
+        # Aqui o codigo_pedido vai vir como "COMPROVANTE"
+        nome_colab = dados.get("colaborador", "DESCONHECIDO")
+        novo_nome = f"ETQ {sanitizar(nome_colab)} {sanitizar(data)}.pdf"
+        nome_pasta = "ETIQUETAGENS"
+    else:
+        # Abreviar o setor lido (Para o arquivo PDF)
+        setor_arquivo = _obter_abreviacao(setor_lido, abreviacoes)
+        # O nome da pasta será sempre o Extenso
+        nome_pasta = _obter_nome_extenso(setor_lido, abreviacoes)
+
+        pedido_s = sanitizar(codigo_pedido)
+        setor_s  = sanitizar(setor_arquivo)
+        data_s   = sanitizar(data)
+
+        # Formato do nome de saída: (numero_pedido) (setor_abreviado) (data)
+        formato = config.get("formato_nome_arquivo", "{pedido} {setor} {data}")
+        novo_nome = formato.format(pedido=pedido_s, setor=setor_s, data=data_s) + ".pdf"
+
+    # Construção da árvore de pastas
+    if config.get("organizar_por_data", True):
+        ano, mes = _obter_ano_mes(data)
+        pasta_setor = pasta_comprovantes / ano / mes / sanitizar(nome_pasta)
+    else:
+        pasta_setor = pasta_comprovantes / sanitizar(nome_pasta)
+
+    pasta_setor.mkdir(parents=True, exist_ok=True)
+
+    destino = _nome_unico(pasta_setor / novo_nome)
+    shutil.move(caminho_arquivo, destino)
+
+    msg = f"✓ {Path(caminho_arquivo).name} → {destino.name}"
+    logger.info(msg)
+
+    return {
+        "sucesso": True,
+        "destino": str(destino),
+        "mensagem": msg,
+        "nome_final": destino.name,
+    }
+
+
+def _nome_unico(caminho: Path) -> Path:
+    if not caminho.exists():
+        return caminho
+    stem, suffix, parent = caminho.stem, caminho.suffix, caminho.parent
+    i = 1
+    while True:
+        candidato = parent / f"{stem} ({i}){suffix}"
+        if not candidato.exists():
+            return candidato
+        i += 1
