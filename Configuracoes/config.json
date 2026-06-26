@@ -32,10 +32,11 @@
   "dpi_ocr": 300,
   "notificacoes": true,
   "iniciar_monitorando": false,
-  "tesseract_cmd": "C:\\Users\\nathan.barbosa\\AppData\\Local\\Programs\\Tesseract-OCR\\tesseract.exe",
+  "tesseract_cmd": "C:/Program Files/Tesseract-OCR/tesseract.exe",
   "organizar_por_data": true,
   "abreviacoes_setor": {
     "farmacia- angra": "CAF",
+    "fármacia- angra": "CAF",
     "farmacia litoral": "CAF SET",
     "farmacia satelite pa- angra": "PA CAF",
     "unidades de internacao litoral": "UI",
@@ -63,5 +64,6 @@
     "supervisao assistencial litoral": "SUP. ASSIS.",
     "ambulatorio litoral": "AMBU",
     "endoscopia litoral": "ENDO"
-  }
+  },
+  "apagar_apos_escanear": true
 }

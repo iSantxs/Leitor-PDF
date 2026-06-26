@@ -37,7 +37,7 @@ if not exist "config.json" python -c "import json; open('config.json','w').write
 echo  Iniciando PyInstaller...
 echo.
 
-pyinstaller --onedir --windowed --name "LeitorPDF" --icon "logo.ico" --add-data "logo.ico;." --add-data "vendor;vendor" --add-data "config.json;." --hidden-import "customtkinter" --hidden-import "PIL._tkinter_finder" --collect-all "customtkinter" --noconfirm main.py
+pyinstaller --onedir --windowed --name "LeitorPDF" --icon "logo.ico" --add-data "logo.ico;." --add-data "vendor;vendor" --add-data "config.json;." --hidden-import "customtkinter" --hidden-import "PIL._tkinter_finder" --hidden-import "tkcalendar" --hidden-import "babel.numbers" --hidden-import "pymupdf" --hidden-import "fitz" --collect-all "customtkinter" --noconfirm main.py
 
 if errorlevel 1 goto :erro_build
 

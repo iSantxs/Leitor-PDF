@@ -76,7 +76,8 @@ def _limpar_nome_arquivo(nome):
 def _formatar_data(data_bruta):
     partes = data_bruta.split("/")
     if len(partes) == 3:
-        ano = partes[2][-2:] 
+        # Preserva ano em 4 digitos se disponivel; senao mantém 2
+        ano = partes[2] if len(partes[2]) == 4 else "20" + partes[2][-2:]
         return f"{partes[0]}-{partes[1]}-{ano}"
     return data_bruta.replace("/", "-")
 

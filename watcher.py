@@ -98,6 +98,10 @@ class MonitorDePasta:
         handler = _PDFHandler(self.callback)
         self._observer = Observer()
         self._observer.schedule(handler, self.pasta, recursive=False)
+        # ATENÇÃO: recursive=False é OBRIGATÓRIO.
+        # A opção "Não apagar original" move os PDFs para uma subpasta __processados
+        # dentro da pasta monitorada. Se recursive=True, o watcher detectaria
+        # esse movimento e processaria o arquivo novamente em loop infinito.
         self._observer.start()
         self._ativo = True
         logger.info(f"✅ Monitoramento iniciado: {self.pasta}")

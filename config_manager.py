@@ -58,7 +58,7 @@ DEFAULT_CONFIG: Dict[str, Any] = {
     "dpi_ocr": 300,             # DPI para conversão de PDF para imagem (300 = boa qualidade)
     "notificacoes": True,       # Notificações toast do Windows
     "iniciar_monitorando": False, # Iniciar monitoramento automaticamente ao abrir
-    "tesseract_cmd": r"C:\Users\nathan.barbosa\AppData\Local\Programs\Tesseract-OCR\tesseract.exe",
+    "tesseract_cmd": "",              # Vazio = deteccao automatica pelo sistema
     "organizar_por_data": True,
     "abreviacoes_setor": {
         "farmacia- angra": "CAF",

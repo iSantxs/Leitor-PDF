@@ -77,6 +77,196 @@ def resource_path(relative_path):
         base_path = os.path.dirname(os.path.abspath(__file__))
     return os.path.join(base_path, relative_path)
 
+class CorrecaoManualWindow(ctk.CTkToplevel):
+    def __init__(self, parent, caminho_arquivo: str, dados_extraidos: dict, cfg: dict, fila_retorno):
+        super().__init__(parent)
+        self.title("Correção Manual - LeitorPDF")
+        # Janela maior para suportar proporção A4 e zoom
+        self.geometry("1100x700")
+        self.resizable(True, True)
+        self.minsize(900, 600)
+        
+        self.transient(parent)
+        self.grab_set()
+
+        self._retorno = fila_retorno
+        self._cfg = cfg
+        self._dados = dados_extraidos.copy()
+        
+        self.caminho_arquivo = caminho_arquivo
+        self.doc = None
+        self.page = None
+        
+        self.update_idletasks()
+        w, h = 1100, 700
+        x = (self.winfo_screenwidth() - w) // 2
+        y = (self.winfo_screenheight() - h) // 2
+        self.geometry(f"{w}x{h}+{x}+{y}")
+
+        # Main Layout: 2 Columns
+        main_frame = ctk.CTkFrame(self, fg_color="transparent")
+        main_frame.pack(fill="both", expand=True, padx=10, pady=10)
+
+        # Left Column: PDF Viewer (Scrollable)
+        self.left_frame = ctk.CTkScrollableFrame(main_frame, width=600, fg_color="#e0e0e0", corner_radius=10)
+        self.left_frame.pack(side="left", fill="both", expand=True, padx=(0, 10))
+        
+        self.lbl_pdf = ctk.CTkLabel(self.left_frame, text="Carregando PDF...")
+        self.lbl_pdf.pack(expand=True, fill="both", padx=5, pady=5)
+        
+        # Carregar PDF pela primeira vez (after 100ms pra n travar UI)
+        self.after(100, self._render_pdf)
+
+        # Right Column: Form
+        right_frame = ctk.CTkFrame(main_frame, width=400, fg_color="transparent")
+        right_frame.pack(side="right", fill="y", padx=10)
+        
+        nome_arq = Path(caminho_arquivo).name
+        ctk.CTkLabel(right_frame, text="⚠️ Dados Incompletos", font=ctk.CTkFont("Segoe UI", 18, "bold"), text_color="#e67e22").pack(pady=(10,5))
+        
+        lbl_nome = ctk.CTkLabel(right_frame, text=f"Arquivo: {nome_arq}", font=ctk.CTkFont("Segoe UI", 12), text_color="#7f8c8d", wraplength=380)
+        lbl_nome.pack(pady=(0,20))
+
+        frame_form = ctk.CTkFrame(right_frame, fg_color="transparent")
+        frame_form.pack(fill="x")
+
+        ctk.CTkLabel(frame_form, text="Código do Pedido:", font=ctk.CTkFont("Segoe UI", 12, "bold")).pack(anchor="w")
+        self.entry_codigo = ctk.CTkEntry(frame_form, width=380, height=35)
+        self.entry_codigo.pack(pady=(0, 15))
+        if self._dados.get("codigo_pedido"):
+            self.entry_codigo.insert(0, self._dados["codigo_pedido"])
+
+        ctk.CTkLabel(frame_form, text="Setor:", font=ctk.CTkFont("Segoe UI", 12, "bold")).pack(anchor="w")
+        
+        abrevs = self._cfg.get("abreviacoes_setor", {})
+        opcoes_setor = sorted([k.upper() for k in abrevs.keys()])
+        if not opcoes_setor:
+            opcoes_setor = ["(Nenhum setor configurado)"]
+
+        self.combo_setor = ctk.CTkOptionMenu(
+            frame_form, 
+            values=opcoes_setor, 
+            width=380, 
+            height=35,
+            fg_color="#008a4f", 
+            button_color="#006237", 
+            button_hover_color="#004a29"
+        )
+        self.combo_setor.pack(pady=(0, 15))
+        
+        setor_atual = self._dados.get("setor", "")
+        if setor_atual and setor_atual.upper() in opcoes_setor:
+            self.combo_setor.set(setor_atual.upper())
+        else:
+            self.combo_setor.set(opcoes_setor[0] if opcoes_setor else "")
+
+        ctk.CTkLabel(frame_form, text="Data do Pedido:", font=ctk.CTkFont("Segoe UI", 12, "bold")).pack(anchor="w")
+        
+        frame_data = ctk.CTkFrame(frame_form, fg_color="transparent")
+        frame_data.pack(fill="x", pady=(0, 20))
+        
+        self.entry_data = ctk.CTkEntry(frame_data, width=330, height=35, placeholder_text="DD/MM/AAAA")
+        self.entry_data.pack(side="left")
+        if self._dados.get("data"):
+            self.entry_data.insert(0, str(self._dados["data"]))
+            
+        btn_calendario = ctk.CTkButton(
+            frame_data, text="📅", width=40, height=35,
+            fg_color="#008a4f", hover_color="#006237",
+            command=self._abrir_calendario
+        )
+        btn_calendario.pack(side="left", padx=(10, 0))
+
+        frame_btn = ctk.CTkFrame(right_frame, fg_color="transparent")
+        frame_btn.pack(fill="x", side="bottom", pady=20)
+        
+        btn_salvar = ctk.CTkButton(
+            frame_btn, text="Adicionar", width=180, height=40,
+            fg_color="#008a4f", hover_color="#006237", font=ctk.CTkFont("Segoe UI", 13, "bold"),
+            command=self._salvar
+        )
+        btn_salvar.pack(side="left")
+
+        btn_cancelar = ctk.CTkButton(
+            frame_btn, text="Cancelar (Erro)", width=180, height=40,
+            fg_color="#e74c3c", hover_color="#c0392b", font=ctk.CTkFont("Segoe UI", 13, "bold"),
+            command=self._cancelar
+        )
+        btn_cancelar.pack(side="right")
+        
+        self.protocol("WM_DELETE_WINDOW", self._cancelar)
+        self.bind("<Return>", lambda e: self._salvar())
+
+    def _render_pdf(self):
+        try:
+            if not self.doc:
+                import fitz
+                self.doc = fitz.open(self.caminho_arquivo)
+                self.page = self.doc.load_page(0)
+            
+            from PIL import Image
+            mat = fitz.Matrix(1.5, 1.5)
+            pix = self.page.get_pixmap(matrix=mat)
+            img = Image.frombytes("RGB", [pix.width, pix.height], pix.samples)
+            
+            ctk_img = ctk.CTkImage(light_image=img, dark_image=img, size=(pix.width//1.5, pix.height//1.5))
+            self.lbl_pdf.configure(image=ctk_img, text="")
+        except Exception as e:
+            self.lbl_pdf.configure(text=f"Erro ao carregar PDF:\n{e}")
+
+    def _abrir_calendario(self):
+        try:
+            import tkinter as tk
+            from tkcalendar import Calendar
+            
+            top = tk.Toplevel(self)
+            top.title("Calendário")
+            top.resizable(False, False)
+            top.transient(self)
+            top.grab_set()
+            
+            self.update_idletasks()
+            x = self.winfo_rootx() + (self.winfo_width() // 2) - 125
+            y = self.winfo_rooty() + (self.winfo_height() // 2) - 125
+            top.geometry(f"+{x}+{y}")
+            
+            cal = Calendar(top, selectmode='day', date_pattern='dd/mm/yyyy',
+                           background='#008a4f', foreground='white', borderwidth=2)
+            cal.pack(pady=20, expand=True, fill="both")
+            
+            def _selecionar():
+                data_sel = cal.get_date()
+                self.entry_data.delete(0, "end")
+                self.entry_data.insert(0, data_sel)
+                top.grab_release()
+                top.destroy()
+                
+            tk.Button(top, text="Confirmar", command=_selecionar, bg="#008a4f", fg="white", font=("Segoe UI", 10, "bold")).pack(pady=10)
+        except Exception as e:
+            print("Erro ao abrir calendário:", e)
+
+    def _salvar(self):
+        self._dados["codigo_pedido"] = self.entry_codigo.get()
+        self._dados["setor"] = self.combo_setor.get()
+        self._dados["data"] = self.entry_data.get()
+            
+        self._retorno.put(self._dados)
+        
+        # Fecha documento pra liberar arquivo
+        if self.doc:
+            self.doc.close()
+            
+        self.grab_release()
+        self.destroy()
+
+    def _cancelar(self):
+        self._retorno.put(None)
+        
+        if self.doc:
+            self.doc.close()
+            
+        self.grab_release()
+        self.destroy()
 class MainWindow(ctk.CTk):
     def __init__(self):
         super().__init__()
@@ -390,43 +580,89 @@ class MainWindow(ctk.CTk):
             self._btn_monitor.configure(text="▶ Iniciar Monitoramento", fg_color=C_PRIMARY, hover_color=C_PRIMARY_HOVER)
             self._card_status.configure(text="⏹ Parado", text_color="#e74c3c")
 
-    def _processar_pdf_em_background(self, caminho: str):
-        def _processar():
-            _fila_log.put({"tipo": "log", "msg": f"🔍 Extraindo: {Path(caminho).name}", "nivel": "INFO"})
+    def _verificar_trava(self, caminho: str) -> bool:
+        """Testa se o arquivo esta sendo escrito pelo scanner."""
+        max_tentativas = 5
+        for _ in range(max_tentativas):
             try:
-                dados = extrair_dados_pdf(
-                    caminho,
-                    padroes=self._cfg["padroes"],
-                    idioma=self._cfg.get("idioma_ocr", "por+eng"),
-                    dpi=self._cfg.get("dpi_ocr", 300),
-                )
-                
-                # Intervenção Manual: Se for etiquetagem e não tiver colaborador
-                if dados.get("setor") == "ETIQUETAGEM":
-                    _fila_log.put({"tipo": "pedir_colaborador", "arquivo": caminho})
-                    colab = _fila_dialog.get() # Bloqueia até a UI responder
-                    if not colab: colab = "DESCONHECIDO"
-                    dados["colaborador"] = colab
+                # Tenta abrir para append (exclusivo)
+                with open(caminho, 'a'):
+                    pass
+                return True
+            except PermissionError:
+                time.sleep(1)
+            except Exception:
+                # Outro erro (arquivo nao existe, etc), deixa o fluxo normal capturar
+                return True
+        return False
 
-                resultado = organizar_arquivo(caminho, dados, self._cfg)
+    def _processar_arquivo_sincrono(self, caminho: str):
+        if not self._verificar_trava(caminho):
+            _fila_log.put({"tipo": "log", "msg": f"⏳ Arquivo bloqueado pelo scanner (aguardando...): {Path(caminho).name}", "nivel": "WARNING"})
+            return
+            
+        _fila_log.put({"tipo": "log", "msg": f"🔍 Extraindo: {Path(caminho).name}", "nivel": "INFO"})
+        try:
+            dados = extrair_dados_pdf(
+                caminho,
+                padroes=self._cfg["padroes"],
+                idioma=self._cfg.get("idioma_ocr", "por+eng"),
+                dpi=self._cfg.get("dpi_ocr", 300),
+            )
+            
+            # Intervenção Manual
+            if dados.get("setor") == "ETIQUETAGEM":
+                _fila_log.put({"tipo": "pedir_colaborador", "arquivo": caminho})
+                colab = _fila_dialog.get() # Bloqueia até a UI responder
+                if not colab: colab = "DESCONHECIDO"
+                dados["colaborador"] = colab
+            else:
+                campos_req = {"setor": "Setor", "codigo_pedido": "Código do Pedido", "data": "Data"}
+                faltando = [k for k in campos_req.keys() if not dados.get(k)]
+                if faltando:
+                    _fila_log.put({"tipo": "pedir_correcao_manual", "arquivo": caminho, "dados": dados})
+                    try:
+                        resp = _fila_dialog.get(timeout=300)  # timeout de 5 minutos
+                    except queue.Empty:
+                        # Janela fechou sem resposta (crash ou timeout) → trata como cancelado
+                        resp = None
+                    if resp:  # dicionario preenchido
+                        dados.update(resp)
+            
+            resultado = organizar_arquivo(caminho, dados, self._cfg)
 
-                if resultado["sucesso"]:
-                    self._contadores["sucesso"] += 1
-                    self._contadores["total"] += 1
-                    _fila_log.put({"tipo": "log", "msg": resultado["mensagem"], "nivel": "SUCESSO"})
-                    self._notificar(f"✓ {resultado.get('nome_final','')}", resultado.get("setor", ""))
-                else:
-                    self._contadores["erro"] += 1
-                    self._contadores["total"] += 1
-                    _fila_log.put({"tipo": "log", "msg": resultado["mensagem"], "nivel": "WARNING"})
-
-                _fila_log.put({"tipo": "contadores", "dados": self._contadores})
-
-            except Exception as exc:
-                _fila_log.put({"tipo": "log", "msg": f"❌ Erro: {exc}", "nivel": "ERROR"})
+            if resultado["sucesso"]:
+                self._contadores["sucesso"] += 1
+                self._contadores["total"] += 1
+                _fila_log.put({"tipo": "log", "msg": resultado["mensagem"], "nivel": "SUCESSO"})
+                self._notificar(f"✓ {resultado.get('nome_final','')}", resultado.get("setor", ""))
+            else:
                 self._contadores["erro"] += 1
+                self._contadores["total"] += 1
+                _fila_log.put({"tipo": "log", "msg": resultado["mensagem"], "nivel": "WARNING"})
 
-        threading.Thread(target=_processar, daemon=True).start()
+            _fila_log.put({"tipo": "contadores", "dados": self._contadores})
+
+        except Exception as exc:
+            _fila_log.put({"tipo": "log", "msg": f"❌ Erro: {exc}", "nivel": "ERROR"})
+            self._contadores["erro"] += 1
+            
+            try:
+                import shutil
+                from file_organizer import _nome_unico
+                p_erros_cfg = self._cfg.get("pasta_erros", "")
+                if not p_erros_cfg:
+                    p_erros = Path(self._cfg.get("pasta_comprovantes", "")) / "Erros"
+                else:
+                    p_erros = Path(p_erros_cfg)
+                p_erros.mkdir(parents=True, exist_ok=True)
+                destino = _nome_unico(p_erros / f"ERRO_{Path(caminho).name}")
+                shutil.move(caminho, destino)
+            except Exception:
+                pass
+
+    def _processar_pdf_em_background(self, caminho: str):
+        threading.Thread(target=self._processar_arquivo_sincrono, args=(caminho,), daemon=True).start()
 
     def _processar_lote_agora(self):
         pasta = self._cfg.get("pasta_entrada", "")
@@ -442,38 +678,17 @@ class MainWindow(ctk.CTk):
         self._log_gui(f"🚀 Iniciando Lote: {len(arquivos)} arquivos...", "info")
         self._btn_batch.configure(state="disabled")
         
-        # Cria uma fila de processamento sequencial para não sobrecarregar
         def _worker():
-            for arquivo in arquivos:
-                if not arquivo.exists(): continue
-                self._log_gui(f"Processando lote: {arquivo.name}", "info")
-                
-                dados = extrair_dados_pdf(
-                    str(arquivo),
-                    padroes=self._cfg["padroes"],
-                    idioma=self._cfg.get("idioma_ocr", "por+eng"),
-                    dpi=self._cfg.get("dpi_ocr", 300),
-                )
-                
-                if dados.get("setor") == "ETIQUETAGEM":
-                    _fila_log.put({"tipo": "pedir_colaborador", "arquivo": str(arquivo)})
-                    colab = _fila_dialog.get()
-                    dados["colaborador"] = colab or "DESCONHECIDO"
-
-                resultado = organizar_arquivo(str(arquivo), dados, self._cfg)
-                if resultado["sucesso"]:
-                    self._contadores["sucesso"] += 1
-                    _fila_log.put({"tipo": "log", "msg": resultado["mensagem"], "nivel": "SUCESSO"})
-                else:
-                    self._contadores["erro"] += 1
-                    _fila_log.put({"tipo": "log", "msg": resultado["mensagem"], "nivel": "WARNING"})
-                
-                self._contadores["total"] += 1
-                _fila_log.put({"tipo": "contadores", "dados": self._contadores})
-                time.sleep(0.5)
-                
-            self._log_gui("✅ Lote Concluído!", "sucesso")
-            self.after(0, lambda: self._btn_batch.configure(state="normal"))
+            try:
+                for arquivo in arquivos:
+                    if not arquivo.exists(): continue
+                    self._log_gui(f"Processando lote: {arquivo.name}", "info")
+                    self._processar_arquivo_sincrono(str(arquivo))
+                    time.sleep(0.5)
+                    
+                self._log_gui("✅ Lote Concluído!", "sucesso")
+            finally:
+                self.after(0, lambda: self._btn_batch.configure(state="normal"))
             
         threading.Thread(target=_worker, daemon=True).start()
 
@@ -495,6 +710,10 @@ class MainWindow(ctk.CTk):
                     dialog = ctk.CTkInputDialog(text=f"Etiquetagem detectada.\nQual o nome do Colaborador?\nArquivo: {nome}", title="Inserir Colaborador")
                     res = dialog.get_input()
                     _fila_dialog.put(res)
+                elif item.get("tipo") == "pedir_correcao_manual":
+                    arquivo = item["arquivo"]
+                    dados = item["dados"]
+                    CorrecaoManualWindow(self, arquivo, dados, self._cfg, _fila_dialog)
                 elif item.get("tipo") == "log":
                     msg = item.get("msg", "")
                     nivel = item.get("nivel", "INFO").upper()

@@ -55,6 +55,7 @@ class SettingsWindow(ctk.CTkToplevel):
         self._v_notif      = tk.BooleanVar(value=self._cfg.get("notificacoes", True))
         self._v_autostart  = tk.BooleanVar(value=self._cfg.get("iniciar_monitorando", False))
         self._v_tess_cmd   = tk.StringVar(value=self._cfg.get("tesseract_cmd", ""))
+        self._v_apagar_apos_escanear = tk.BooleanVar(value=self._cfg.get("apagar_apos_escanear", True))
         self._v_org_data   = tk.BooleanVar(value=self._cfg.get("organizar_por_data", True))
 
         # Padrões OCR como texto editável
@@ -119,8 +120,14 @@ class SettingsWindow(ctk.CTkToplevel):
         self._campo_pasta_cfg(p, "📂 Pasta de Comprovantes (Raiz):", self._v_saida,
             "Raiz onde ficam as subpastas de cada setor.")
         self._campo_pasta_cfg(p, "⚠ Pasta de Arquivos com Erro:", self._v_erros,
-            "Onde irão PDFs que não puderam ser identificados.\nVazio = subpasta '__nao_identificados' automática.")
+            "Onde irão PDFs que não puderam ser identificados.\nVazio = subpasta 'Erros' automática.")
 
+        ctk.CTkSwitch(p, text="🗑 Apagar PDF original após organizar com sucesso",
+                      variable=self._v_apagar_apos_escanear,
+                      progress_color=C_PRIMARY,
+                      text_color=C_TEXT,
+                      font=ctk.CTkFont("Segoe UI", 13)).pack(anchor="w", pady=(20, 4))
+                      
         ctk.CTkSwitch(p, text="📅 Organizar pastas por Ano e Mês (Ex: 2026/Julho/Setor/)",
                       variable=self._v_org_data,
                       progress_color=C_PRIMARY,
@@ -273,6 +280,7 @@ class SettingsWindow(ctk.CTkToplevel):
             "idioma_ocr":             self._v_idioma.get().strip(),
             "notificacoes":           self._v_notif.get(),
             "iniciar_monitorando":    self._v_autostart.get(),
+            "apagar_apos_escanear":   self._v_apagar_apos_escanear.get(),
             "tesseract_cmd":          self._v_tess_cmd.get().strip(),
             "organizar_por_data":     self._v_org_data.get(),
         })

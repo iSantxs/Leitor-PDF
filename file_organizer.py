@@ -5,6 +5,7 @@ Organização de arquivos PDF: renomeia e move para a pasta correta do setor.
 import re
 import shutil
 import logging
+import unicodedata
 from pathlib import Path
 from typing import Optional, Dict
 
@@ -15,14 +16,20 @@ MESES = [
     "Julho", "Agosto", "Setembro", "Outubro", "Novembro", "Dezembro"
 ]
 
+def remover_acentos(texto: str) -> str:
+    if not isinstance(texto, str): return texto
+    return unicodedata.normalize('NFKD', texto).encode('ASCII', 'ignore').decode('ASCII')
+
 def sanitizar(texto: str) -> str:
-    """Remove caracteres inválidos para nomes de arquivo/pasta no Windows."""
+    """Remove caracteres inválidos para nomes de arquivo/pasta no Windows e remove acentos."""
+    texto = remover_acentos(texto)
     return re.sub(r'[\\/:*?"<>|]', "_", texto).strip()
 
 def _obter_ano_mes(data_str: str):
-    """Extrai ano e mês da string de data (DD-MM-AAAA ou DD-MM-AA)."""
+    """Extrai ano e mês da string de data (qualquer separador: - / _)."""
     try:
-        partes = data_str.split("-")
+        import re
+        partes = re.split(r'[-/_]', data_str)
         if len(partes) == 3:
             mes = int(partes[1])
             ano_str = partes[2]
@@ -35,6 +42,7 @@ def _obter_ano_mes(data_str: str):
 
 def limpar_str(s: str) -> str:
     import re
+    s = remover_acentos(s)
     return re.sub(r'\s+', ' ', s).strip().lower()
 
 def _obter_nome_extenso(setor_abrev: str, abreviacoes: dict) -> str:
@@ -65,7 +73,7 @@ def organizar_arquivo(
     pasta_erros_cfg = config.get("pasta_erros", "")
     pasta_erros = (
         Path(pasta_erros_cfg) if pasta_erros_cfg
-        else pasta_comprovantes / "__nao_identificados"
+        else pasta_comprovantes / "Erros"
     )
     
     codigo_pedido = dados.get("codigo_pedido")
@@ -82,8 +90,11 @@ def organizar_arquivo(
 
     if campos_faltando:
         pasta_erros.mkdir(parents=True, exist_ok=True)
-        destino = _nome_unico(pasta_erros / Path(caminho_arquivo).name)
+        destino = _nome_unico(pasta_erros / f"ERRO_{Path(caminho_arquivo).name}")
+        
+        # Em caso de erro, SEMPRE move para a pasta Erros (remove da entrada).
         shutil.move(caminho_arquivo, destino)
+            
         msg = f"⚠ Campos não identificados: {', '.join(campos_faltando)} → movido para erros"
         logger.warning(f"{Path(caminho_arquivo).name}: {msg}")
         return {
@@ -100,7 +111,7 @@ def organizar_arquivo(
         # Formato: ETQ (NOME COLABORADOR) (DATA dd/mm/yy).pdf
         # Aqui o codigo_pedido vai vir como "COMPROVANTE"
         nome_colab = dados.get("colaborador", "DESCONHECIDO")
-        novo_nome = f"ETQ {sanitizar(nome_colab)} {sanitizar(data)}.pdf"
+        novo_nome = f"ETQ {sanitizar(nome_colab)} {sanitizar(data.replace('/', '-'))}.pdf"
         nome_pasta = "ETIQUETAGENS"
     else:
         # Abreviar o setor lido (Para o arquivo PDF)
@@ -110,7 +121,7 @@ def organizar_arquivo(
 
         pedido_s = sanitizar(codigo_pedido)
         setor_s  = sanitizar(setor_arquivo)
-        data_s   = sanitizar(data)
+        data_s   = sanitizar(data.replace('/', '-'))
 
         # Formato do nome de saída: (numero_pedido) (setor_abreviado) (data)
         formato = config.get("formato_nome_arquivo", "{pedido} {setor} {data}")
@@ -126,7 +137,14 @@ def organizar_arquivo(
     pasta_setor.mkdir(parents=True, exist_ok=True)
 
     destino = _nome_unico(pasta_setor / novo_nome)
-    shutil.move(caminho_arquivo, destino)
+    
+    if config.get("apagar_apos_escanear", True):
+        shutil.move(caminho_arquivo, destino)
+    else:
+        shutil.copy2(caminho_arquivo, destino)
+        pasta_proc = Path(caminho_arquivo).parent / "__processados"
+        pasta_proc.mkdir(exist_ok=True)
+        shutil.move(caminho_arquivo, _nome_unico(pasta_proc / Path(caminho_arquivo).name))
 
     msg = f"✓ {Path(caminho_arquivo).name} → {destino.name}"
     logger.info(msg)
