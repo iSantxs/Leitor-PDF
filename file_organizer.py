@@ -33,19 +33,25 @@ def _obter_ano_mes(data_str: str):
         pass
     return "Desconhecido", "Desconhecido"
 
+def limpar_str(s: str) -> str:
+    import re
+    return re.sub(r'\s+', ' ', s).strip().lower()
+
 def _obter_nome_extenso(setor_abrev: str, abreviacoes: dict) -> str:
     """Retorna o nome completo associado a uma abreviação, se existir."""
+    setor_limpo = limpar_str(setor_abrev)
     for original, abrev in abreviacoes.items():
-        if abrev.lower() == setor_abrev.lower():
+        if limpar_str(abrev) == setor_limpo:
             return original.upper()
-        # Fallback: if it was passed the original
-        if original.lower() == setor_abrev.lower():
+        # Fallback: se o que chegou foi o original com possíveis espaços a mais
+        if limpar_str(original) in setor_limpo:
             return original.upper()
     return setor_abrev.upper()
 
 def _obter_abreviacao(setor_extenso: str, abreviacoes: dict) -> str:
+    setor_limpo = limpar_str(setor_extenso)
     for original, abrev in abreviacoes.items():
-        if original.lower() == setor_extenso.lower():
+        if limpar_str(original) in setor_limpo:
             return abrev
     return setor_extenso
 

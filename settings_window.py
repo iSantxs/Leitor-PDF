@@ -16,6 +16,16 @@ C_PRIMARY_HOVER = "#006237"
 C_TEXT = "#333333"
 C_TEXT_MUTED = "#777777"
 
+
+def resource_path(relative_path):
+    import sys
+    import os
+    try:
+        base_path = sys._MEIPASS
+    except Exception:
+        base_path = os.path.dirname(os.path.abspath(__file__))
+    return os.path.join(base_path, relative_path)
+
 class SettingsWindow(ctk.CTkToplevel):
     """Diálogo de configurações com abas."""
 
@@ -29,6 +39,10 @@ class SettingsWindow(ctk.CTkToplevel):
         self.resizable(False, False)
         self.grab_set()
         self._centralizar()
+        try:
+            self.after(200, lambda: self.iconbitmap(resource_path("logo.ico")))
+        except Exception:
+            pass
         self.configure(fg_color=C_BG)
 
         # Variáveis

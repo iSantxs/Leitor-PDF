@@ -10,6 +10,16 @@ from pathlib import Path
 from config_manager import carregar_config, salvar_config
 
 
+
+def resource_path(relative_path):
+    import sys
+    import os
+    try:
+        base_path = sys._MEIPASS
+    except Exception:
+        base_path = os.path.dirname(os.path.abspath(__file__))
+    return os.path.join(base_path, relative_path)
+
 class SetupWizard(ctk.CTkToplevel):
     """Janela de configuração inicial em 3 etapas."""
 
@@ -23,10 +33,15 @@ class SetupWizard(ctk.CTkToplevel):
 
         # Janela
         self.title("Configuração Inicial — Leitor de PDF")
-        self.geometry("620x500")
+        self.geometry("620x600")
         self.resizable(False, False)
         self.grab_set()
         self._centralizar()
+        self.configure(fg_color="#f4f7f6")
+        try:
+            self.after(200, lambda: self.iconbitmap(resource_path("logo.ico")))
+        except Exception:
+            pass
 
         # Variáveis de formulário
         self._pasta_entrada = tk.StringVar(value=self.config_dados.get("pasta_entrada", ""))
@@ -42,7 +57,7 @@ class SetupWizard(ctk.CTkToplevel):
 
     def _construir_ui(self):
         # Header com título e indicador de progresso
-        self._frame_header = ctk.CTkFrame(self, fg_color="#1a1a2e", corner_radius=0, height=80)
+        self._frame_header = ctk.CTkFrame(self, fg_color="#ffffff", corner_radius=0, height=80)
         self._frame_header.pack(fill="x")
         self._frame_header.pack_propagate(False)
 
@@ -50,7 +65,7 @@ class SetupWizard(ctk.CTkToplevel):
             self._frame_header,
             text="⚙  Configuração Inicial",
             font=ctk.CTkFont("Segoe UI", 20, "bold"),
-            text_color="#e2e2e2",
+            text_color="#008a4f",
         ).pack(side="left", padx=24, pady=20)
 
         # Indicador de etapa (direita do header)
@@ -58,34 +73,34 @@ class SetupWizard(ctk.CTkToplevel):
             self._frame_header,
             text="",
             font=ctk.CTkFont("Segoe UI", 13),
-            text_color="#7f8c8d",
+            text_color="#777777",
         )
         self._lbl_etapa.pack(side="right", padx=24)
 
         # Barra de progresso
-        self._progresso = ctk.CTkProgressBar(self, height=4, fg_color="#2c2c3e", progress_color="#4ecca3")
+        self._progresso = ctk.CTkProgressBar(self, height=4, fg_color="#e0e0e0", progress_color="#008a4f")
         self._progresso.pack(fill="x")
         self._progresso.set(0)
 
-        # Área de conteúdo da etapa atual
-        self._frame_conteudo = ctk.CTkFrame(self, fg_color="transparent")
-        self._frame_conteudo.pack(fill="both", expand=True, padx=30, pady=20)
-
-        # Botões de navegação
-        self._frame_nav = ctk.CTkFrame(self, fg_color="#1a1a2e", corner_radius=0, height=64)
+        # Botões de navegação (Empacotar PRIMEIRO para garantir espaço no fundo)
+        self._frame_nav = ctk.CTkFrame(self, fg_color="#ffffff", corner_radius=0, height=64)
         self._frame_nav.pack(fill="x", side="bottom")
         self._frame_nav.pack_propagate(False)
 
+        # Área de conteúdo da etapa atual (Empacotar POR ÚLTIMO com expand=True)
+        self._frame_conteudo = ctk.CTkFrame(self, fg_color="transparent")
+        self._frame_conteudo.pack(fill="both", expand=True, padx=30, pady=20)
+
         self._btn_voltar = ctk.CTkButton(
             self._frame_nav, text="← Voltar", width=120,
-            fg_color="#2c2c3e", hover_color="#3a3a5c", text_color="#a0a0b0",
+            fg_color="#e0e0e0", hover_color="#c8c8c8", text_color="#333333",
             command=self._voltar,
         )
         self._btn_voltar.pack(side="left", padx=20, pady=14)
 
         self._btn_avancar = ctk.CTkButton(
             self._frame_nav, text="Avançar →", width=140,
-            fg_color="#4ecca3", hover_color="#3ab88f", text_color="#0a0a1a",
+            fg_color="#008a4f", hover_color="#006237", text_color="#ffffff",
             font=ctk.CTkFont("Segoe UI", 13, "bold"),
             command=self._avancar,
         )
@@ -106,13 +121,13 @@ class SetupWizard(ctk.CTkToplevel):
 
         if etapa == 0:
             self._etapa_boas_vindas()
-            self._btn_avancar.configure(text="Começar →")
+            self._btn_avancar.configure(text="Começar →", width=140)
         elif etapa == 1:
             self._etapa_pasta_entrada()
-            self._btn_avancar.configure(text="Avançar →")
+            self._btn_avancar.configure(text="Avançar →", width=140)
         elif etapa == 2:
             self._etapa_pasta_saida()
-            self._btn_avancar.configure(text="✓  Salvar e Começar")
+            self._btn_avancar.configure(text="✓  Salvar e Começar", width=180)
 
     def _avancar(self):
         if self._etapa_atual == 1 and not self._validar_etapa1():
@@ -138,7 +153,7 @@ class SetupWizard(ctk.CTkToplevel):
             self._frame_conteudo,
             text="Bem-vindo ao Leitor de PDF! 👋",
             font=ctk.CTkFont("Segoe UI", 18, "bold"),
-            text_color="#e2e2e2",
+            text_color="#008a4f",
         ).pack(anchor="w", pady=(10, 6))
 
         ctk.CTkLabel(
@@ -152,7 +167,7 @@ class SetupWizard(ctk.CTkToplevel):
                 "  🔔  Te avisa quando um arquivo é processado"
             ),
             font=ctk.CTkFont("Segoe UI", 13),
-            text_color="#b0b0c0",
+            text_color="#333333",
             justify="left",
         ).pack(anchor="w", pady=(0, 10))
 
@@ -160,7 +175,7 @@ class SetupWizard(ctk.CTkToplevel):
             self._frame_conteudo,
             text="💡  Você poderá alterar qualquer configuração depois pelo menu Configurações.",
             font=ctk.CTkFont("Segoe UI", 12),
-            text_color="#4ecca3",
+            text_color="#008a4f",
             justify="left",
         ).pack(anchor="w")
 
@@ -169,14 +184,14 @@ class SetupWizard(ctk.CTkToplevel):
             self._frame_conteudo,
             text="📥  Pasta de Entrada do Scanner",
             font=ctk.CTkFont("Segoe UI", 17, "bold"),
-            text_color="#e2e2e2",
+            text_color="#008a4f",
         ).pack(anchor="w", pady=(10, 4))
 
         ctk.CTkLabel(
             self._frame_conteudo,
             text="Selecione a pasta onde a impressora/scanner salva os PDFs automaticamente.",
             font=ctk.CTkFont("Segoe UI", 13),
-            text_color="#7f8c8d",
+            text_color="#777777",
             wraplength=540,
             justify="left",
         ).pack(anchor="w", pady=(0, 20))
@@ -188,7 +203,7 @@ class SetupWizard(ctk.CTkToplevel):
             self._frame_conteudo,
             text="📂  Pasta de Comprovantes",
             font=ctk.CTkFont("Segoe UI", 17, "bold"),
-            text_color="#e2e2e2",
+            text_color="#008a4f",
         ).pack(anchor="w", pady=(10, 4))
 
         ctk.CTkLabel(
@@ -198,7 +213,7 @@ class SetupWizard(ctk.CTkToplevel):
                 "Exemplo: C:\\Comprovantes  (onde existem subpastas como TI, RH, etc.)"
             ),
             font=ctk.CTkFont("Segoe UI", 13),
-            text_color="#7f8c8d",
+            text_color="#777777",
             wraplength=540,
             justify="left",
         ).pack(anchor="w", pady=(0, 20))
@@ -209,14 +224,14 @@ class SetupWizard(ctk.CTkToplevel):
             self._frame_conteudo,
             text="\n📁  Pasta para arquivos não identificados (opcional)",
             font=ctk.CTkFont("Segoe UI", 14, "bold"),
-            text_color="#e2e2e2",
+            text_color="#008a4f",
         ).pack(anchor="w", pady=(10, 2))
 
         ctk.CTkLabel(
             self._frame_conteudo,
             text="Se vazio, será criada uma subpasta '__nao_identificados' automaticamente.",
             font=ctk.CTkFont("Segoe UI", 12),
-            text_color="#7f8c8d",
+            text_color="#777777",
         ).pack(anchor="w", pady=(0, 8))
 
         self._campo_pasta(self._frame_conteudo, "Pasta de Erros:", self._pasta_erros, "erros", obrigatorio=False)
@@ -230,7 +245,7 @@ class SetupWizard(ctk.CTkToplevel):
             parent,
             text=label + (" *" if obrigatorio else ""),
             font=ctk.CTkFont("Segoe UI", 13, "bold"),
-            text_color="#c0c0d0",
+            text_color="#333333",
         ).pack(anchor="w")
 
         frame_linha = ctk.CTkFrame(parent, fg_color="transparent")
@@ -241,9 +256,9 @@ class SetupWizard(ctk.CTkToplevel):
             textvariable=variavel,
             height=38,
             font=ctk.CTkFont("Segoe UI", 12),
-            fg_color="#0f0f1a",
-            border_color="#3a3a5c",
-            text_color="#e0e0e0",
+            fg_color="#f4f7f6",
+            border_color="#e0e0e0",
+            text_color="#333333",
             placeholder_text="Clique em Procurar...",
         )
         entry.pack(side="left", fill="x", expand=True, padx=(0, 8))
@@ -253,14 +268,16 @@ class SetupWizard(ctk.CTkToplevel):
             text="Procurar",
             width=90,
             height=38,
-            fg_color="#2c2c3e",
-            hover_color="#3a3a5c",
-            text_color="#a0a0b0",
-            command=lambda: self._escolher_pasta(variavel),
+            fg_color="#008a4f",
+            hover_color="#006237",
+            text_color="#ffffff",
+            command=lambda v=variavel: self._escolher_pasta(v),
         ).pack(side="right")
 
     def _escolher_pasta(self, variavel: tk.StringVar):
+        self.grab_release()
         pasta = filedialog.askdirectory(title="Selecionar pasta", parent=self)
+        self.grab_set()
         if pasta:
             variavel.set(pasta)
 
@@ -303,7 +320,7 @@ class SetupWizard(ctk.CTkToplevel):
 
     def _centralizar(self):
         self.update_idletasks()
-        w, h = 620, 500
+        w, h = 620, 600
         x = (self.winfo_screenwidth() - w) // 2
         y = (self.winfo_screenheight() - h) // 2
         self.geometry(f"{w}x{h}+{x}+{y}")

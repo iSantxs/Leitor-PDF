@@ -1,7 +1,7 @@
 # -*- mode: python ; coding: utf-8 -*-
 from PyInstaller.utils.hooks import collect_all
 
-datas = [('vendor', 'vendor'), ('config.json', '.')]
+datas = [('logo.ico', '.'), ('vendor', 'vendor'), ('config.json', '.')]
 binaries = []
 hiddenimports = ['customtkinter', 'PIL._tkinter_finder']
 tmp_ret = collect_all('customtkinter')
@@ -39,6 +39,7 @@ exe = EXE(
     target_arch=None,
     codesign_identity=None,
     entitlements_file=None,
+    icon=['logo.ico'],
 )
 coll = COLLECT(
     exe,

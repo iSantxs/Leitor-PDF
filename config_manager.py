@@ -5,11 +5,18 @@ Salva as configurações em config.json na pasta do programa.
 
 import json
 import os
+import sys
 from pathlib import Path
 from typing import Any, Dict
 
 # Caminho do arquivo de configuração (fica ao lado do executável / script)
-CONFIG_FILE = Path(__file__).parent / "config.json"
+if getattr(sys, 'frozen', False):
+    BASE_DIR = Path(sys.executable).parent / "Configuracoes"
+else:
+    BASE_DIR = Path(__file__).parent / "Configuracoes"
+
+BASE_DIR.mkdir(parents=True, exist_ok=True)
+CONFIG_FILE = BASE_DIR / "config.json"
 
 # Configuração padrão — usada na primeira execução
 DEFAULT_CONFIG: Dict[str, Any] = {
@@ -55,6 +62,7 @@ DEFAULT_CONFIG: Dict[str, Any] = {
     "organizar_por_data": True,
     "abreviacoes_setor": {
         "farmacia- angra": "CAF",
+        "fármacia- angra": "CAF",
         "farmacia litoral": "CAF SET",
         "farmacia satelite pa- angra": "PA CAF",
         "unidades de internacao litoral": "UI",

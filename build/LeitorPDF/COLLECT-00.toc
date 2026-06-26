@@ -2,11 +2,11 @@
    'C:\\Users\\Santxs\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\81d243bd2c585b0f4821__mypyc.cp314-win_amd64.pyd',
    'EXTENSION'),
   ('LeitorPDF.exe',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\build\\LeitorPDF\\LeitorPDF.exe',
    'EXECUTABLE'),
   ('Lerc.dll',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\Lerc.dll',
    'BINARY'),
   ('MSVCP140.dll',
@@ -3025,11 +3025,11 @@
    'Adoptium\\jdk-25.0.1.8-hotspot\\bin\\api-ms-win-crt-utility-l1-1-0.dll',
    'BINARY'),
   ('base_library.zip',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\build\\LeitorPDF\\base_library.zip',
    'DATA'),
   ('cairo.dll',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\cairo.dll',
    'BINARY'),
   ('certifi\\cacert.pem',
@@ -3039,7 +3039,7 @@
    'C:\\Users\\Santxs\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\certifi\\py.typed',
    'DATA'),
   ('charset.dll',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\charset.dll',
    'BINARY'),
   ('charset_normalizer\\cd.cp314-win_amd64.pyd',
@@ -3049,7 +3049,7 @@
    'C:\\Users\\Santxs\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\charset_normalizer\\md.cp314-win_amd64.pyd',
    'EXTENSION'),
   ('config.json',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\config.json',
    'DATA'),
   ('customtkinter-5.2.2.dist-info\\INSTALLER',
@@ -3230,62 +3230,72 @@
    'C:\\Users\\Santxs\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\customtkinter\\windows\\widgets\\utility\\utility_functions.py',
    'DATA'),
   ('deflate.dll',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\deflate.dll',
    'BINARY'),
+  ('fontTools\\misc\\bezierTools.cp314-win_amd64.pyd',
+   'C:\\Users\\Santxs\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\fontTools\\misc\\bezierTools.cp314-win_amd64.pyd',
+   'EXTENSION'),
+  ('fontTools\\varLib\\iup.cp314-win_amd64.pyd',
+   'C:\\Users\\Santxs\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\fontTools\\varLib\\iup.cp314-win_amd64.pyd',
+   'EXTENSION'),
   ('fontconfig-1.dll',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\fontconfig-1.dll',
    'BINARY'),
   ('freetype.dll',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\freetype.dll',
    'BINARY'),
   ('iconv.dll',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\iconv.dll',
    'BINARY'),
   ('jpeg8.dll',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\jpeg8.dll',
    'BINARY'),
   ('lcms2.dll',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\lcms2.dll',
    'BINARY'),
   ('libcrypto-3-x64.dll',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\libcrypto-3-x64.dll',
    'BINARY'),
   ('libcrypto-3.dll',
    'C:\\Users\\Santxs\\AppData\\Local\\Programs\\Python\\Python314\\DLLs\\libcrypto-3.dll',
    'BINARY'),
   ('libcurl.dll',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\libcurl.dll',
    'BINARY'),
   ('libexpat.dll',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\libexpat.dll',
    'BINARY'),
   ('libffi-8.dll',
    'C:\\Users\\Santxs\\AppData\\Local\\Programs\\Python\\Python314\\DLLs\\libffi-8.dll',
    'BINARY'),
   ('liblzma.dll',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\liblzma.dll',
    'BINARY'),
   ('libpng16.dll',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\libpng16.dll',
    'BINARY'),
   ('libssh2.dll',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\libssh2.dll',
    'BINARY'),
   ('libssl-3.dll',
    'C:\\Users\\Santxs\\AppData\\Local\\Programs\\Python\\Python314\\DLLs\\libssl-3.dll',
    'BINARY'),
+  ('logo.ico',
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
+   'PDF\\logo.ico',
+   'DATA'),
   ('numpy-2.5.0.dist-info\\DELVEWHEEL',
    'C:\\Users\\Santxs\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\numpy-2.5.0.dist-info\\DELVEWHEEL',
    'DATA'),
@@ -3401,20 +3411,32 @@
    'C:\\Users\\Santxs\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\numpy\\random\\mtrand.cp314-win_amd64.pyd',
    'EXTENSION'),
   ('openjp2.dll',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\openjp2.dll',
    'BINARY'),
   ('pixman-1-0.dll',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\pixman-1-0.dll',
    'BINARY'),
   ('poppler.dll',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\poppler.dll',
    'BINARY'),
   ('pyexpat.pyd',
    'C:\\Users\\Santxs\\AppData\\Local\\Programs\\Python\\Python314\\DLLs\\pyexpat.pyd',
    'EXTENSION'),
+  ('pymupdf\\_extra.pyd',
+   'C:\\Users\\Santxs\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\pymupdf\\_extra.pyd',
+   'EXTENSION'),
+  ('pymupdf\\_mupdf.pyd',
+   'C:\\Users\\Santxs\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\pymupdf\\_mupdf.pyd',
+   'EXTENSION'),
+  ('pymupdf\\mupdfcpp64.dll',
+   'C:\\Users\\Santxs\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\pymupdf\\mupdfcpp64.dll',
+   'BINARY'),
+  ('python3.dll',
+   'C:\\Users\\Santxs\\AppData\\Local\\Programs\\Python\\Python314\\python3.dll',
+   'BINARY'),
   ('python314.dll',
    'C:\\Users\\Santxs\\AppData\\Local\\Programs\\Python\\Python314\\python314.dll',
    'BINARY'),
@@ -3446,6 +3468,9 @@
    'C:\\Users\\Santxs\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\setuptools\\_vendor\\jaraco\\text\\Lorem '
    'ipsum.txt',
    'DATA'),
+  ('simplejson\\_speedups.cp314-win_amd64.pyd',
+   'C:\\Users\\Santxs\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\simplejson\\_speedups.cp314-win_amd64.pyd',
+   'EXTENSION'),
   ('tcl86t.dll',
    'C:\\Users\\Santxs\\AppData\\Local\\Programs\\Python\\Python314\\DLLs\\tcl86t.dll',
    'BINARY'),
@@ -3465,7 +3490,7 @@
    'C:\\Users\\Santxs\\AppData\\Local\\Programs\\Python\\Python314\\tcl\\tcl8\\8.6\\http-2.9.8.tm',
    'DATA'),
   ('tiff.dll',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\tiff.dll',
    'BINARY'),
   ('tk86t.dll',
@@ -3479,1933 +3504,1933 @@
    'C:\\Users\\Santxs\\AppData\\Local\\Programs\\Python\\Python314\\DLLs\\unicodedata.pyd',
    'EXTENSION'),
   ('vendor\\poppler\\Library\\bin\\Lerc.dll',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\Lerc.dll',
    'BINARY'),
   ('vendor\\poppler\\Library\\bin\\cairo.dll',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\cairo.dll',
    'BINARY'),
   ('vendor\\poppler\\Library\\bin\\charset.dll',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\charset.dll',
    'BINARY'),
   ('vendor\\poppler\\Library\\bin\\deflate.dll',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\deflate.dll',
    'BINARY'),
   ('vendor\\poppler\\Library\\bin\\expat.dll',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\expat.dll',
    'BINARY'),
   ('vendor\\poppler\\Library\\bin\\fontconfig-1.dll',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\fontconfig-1.dll',
    'BINARY'),
   ('vendor\\poppler\\Library\\bin\\freetype.dll',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\freetype.dll',
    'BINARY'),
   ('vendor\\poppler\\Library\\bin\\iconv.dll',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\iconv.dll',
    'BINARY'),
   ('vendor\\poppler\\Library\\bin\\jpeg8.dll',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\jpeg8.dll',
    'BINARY'),
   ('vendor\\poppler\\Library\\bin\\lcms2.dll',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\lcms2.dll',
    'BINARY'),
   ('vendor\\poppler\\Library\\bin\\libcrypto-3-x64.dll',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\libcrypto-3-x64.dll',
    'BINARY'),
   ('vendor\\poppler\\Library\\bin\\libcurl.dll',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\libcurl.dll',
    'BINARY'),
   ('vendor\\poppler\\Library\\bin\\libexpat.dll',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\libexpat.dll',
    'BINARY'),
   ('vendor\\poppler\\Library\\bin\\liblzma.dll',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\liblzma.dll',
    'BINARY'),
   ('vendor\\poppler\\Library\\bin\\libpng16.dll',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\libpng16.dll',
    'BINARY'),
   ('vendor\\poppler\\Library\\bin\\libssh2.dll',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\libssh2.dll',
    'BINARY'),
   ('vendor\\poppler\\Library\\bin\\libtiff.dll',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\libtiff.dll',
    'BINARY'),
   ('vendor\\poppler\\Library\\bin\\libzstd.dll',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\libzstd.dll',
    'BINARY'),
   ('vendor\\poppler\\Library\\bin\\openjp2.dll',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\openjp2.dll',
    'BINARY'),
   ('vendor\\poppler\\Library\\bin\\pdfattach.exe',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\pdfattach.exe',
    'BINARY'),
   ('vendor\\poppler\\Library\\bin\\pdfdetach.exe',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\pdfdetach.exe',
    'BINARY'),
   ('vendor\\poppler\\Library\\bin\\pdffonts.exe',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\pdffonts.exe',
    'BINARY'),
   ('vendor\\poppler\\Library\\bin\\pdfimages.exe',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\pdfimages.exe',
    'BINARY'),
   ('vendor\\poppler\\Library\\bin\\pdfinfo.exe',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\pdfinfo.exe',
    'BINARY'),
   ('vendor\\poppler\\Library\\bin\\pdfseparate.exe',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\pdfseparate.exe',
    'BINARY'),
   ('vendor\\poppler\\Library\\bin\\pdftocairo.exe',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\pdftocairo.exe',
    'BINARY'),
   ('vendor\\poppler\\Library\\bin\\pdftohtml.exe',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\pdftohtml.exe',
    'BINARY'),
   ('vendor\\poppler\\Library\\bin\\pdftoppm.exe',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\pdftoppm.exe',
    'BINARY'),
   ('vendor\\poppler\\Library\\bin\\pdftops.exe',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\pdftops.exe',
    'BINARY'),
   ('vendor\\poppler\\Library\\bin\\pdftotext.exe',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\pdftotext.exe',
    'BINARY'),
   ('vendor\\poppler\\Library\\bin\\pdfunite.exe',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\pdfunite.exe',
    'BINARY'),
   ('vendor\\poppler\\Library\\bin\\pixman-1-0.dll',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\pixman-1-0.dll',
    'BINARY'),
   ('vendor\\poppler\\Library\\bin\\poppler-cpp.dll',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\poppler-cpp.dll',
    'BINARY'),
   ('vendor\\poppler\\Library\\bin\\poppler-glib.dll',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\poppler-glib.dll',
    'BINARY'),
   ('vendor\\poppler\\Library\\bin\\poppler.dll',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\poppler.dll',
    'BINARY'),
   ('vendor\\poppler\\Library\\bin\\tiff.dll',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\tiff.dll',
    'BINARY'),
   ('vendor\\poppler\\Library\\bin\\zlib.dll',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\zlib.dll',
    'BINARY'),
   ('vendor\\poppler\\Library\\bin\\zstd.dll',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\zstd.dll',
    'BINARY'),
   ('vendor\\poppler\\Library\\bin\\zstd.exe',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\zstd.exe',
    'BINARY'),
   ('vendor\\poppler\\Library\\include\\poppler\\Annot.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\Annot.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\AnnotStampImageHelper.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\AnnotStampImageHelper.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\Array.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\Array.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\BBoxOutputDev.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\BBoxOutputDev.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\CMap.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\CMap.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\CachedFile.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\CachedFile.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\CairoFontEngine.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\CairoFontEngine.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\CairoOutputDev.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\CairoOutputDev.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\CairoRescaleBox.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\CairoRescaleBox.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\Catalog.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\Catalog.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\CertificateInfo.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\CertificateInfo.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\CharCodeToUnicode.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\CharCodeToUnicode.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\CharTypes.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\CharTypes.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\CurlCachedFile.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\CurlCachedFile.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\CurlPDFDocBuilder.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\CurlPDFDocBuilder.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\DateInfo.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\DateInfo.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\Decrypt.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\Decrypt.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\Dict.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\Dict.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\Error.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\Error.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\ErrorCodes.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\ErrorCodes.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\FDPDFDocBuilder.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\FDPDFDocBuilder.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\FILECacheLoader.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\FILECacheLoader.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\FileSpec.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\FileSpec.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\FontEncodingTables.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\FontEncodingTables.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\FontInfo.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\FontInfo.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\Form.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\Form.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\Function.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\Function.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\Gfx.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\Gfx.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\GfxFont.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\GfxFont.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\GfxState.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\GfxState.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\GfxState_helpers.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\GfxState_helpers.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\GlobalParams.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\GlobalParams.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\HashAlgorithm.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\HashAlgorithm.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\Hints.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\Hints.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\JArithmeticDecoder.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\JArithmeticDecoder.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\JBIG2Stream.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\JBIG2Stream.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\JPEG2000Stream.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\JPEG2000Stream.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\JSInfo.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\JSInfo.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\Lexer.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\Lexer.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\Linearization.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\Linearization.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\Link.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\Link.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\LocalPDFDocBuilder.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\LocalPDFDocBuilder.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\MarkedContentOutputDev.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\MarkedContentOutputDev.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\Movie.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\Movie.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\NameToCharCode.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\NameToCharCode.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\NameToUnicodeTable.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\NameToUnicodeTable.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\Object.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\Object.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\OptionalContent.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\OptionalContent.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\Outline.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\Outline.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\OutputDev.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\OutputDev.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\PDFDoc.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\PDFDoc.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\PDFDocBuilder.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\PDFDocBuilder.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\PDFDocEncoding.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\PDFDocEncoding.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\PDFDocFactory.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\PDFDocFactory.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\PSOutputDev.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\PSOutputDev.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\PSTokenizer.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\PSTokenizer.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\Page.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\Page.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\PageTransition.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\PageTransition.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\Parser.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\Parser.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\PopplerCache.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\PopplerCache.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\PreScanOutputDev.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\PreScanOutputDev.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\ProfileData.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\ProfileData.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\Rendition.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\Rendition.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\SecurityHandler.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\SecurityHandler.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\SignatureInfo.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\SignatureInfo.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\Sound.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\Sound.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\SplashOutputDev.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\SplashOutputDev.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\Stream-CCITT.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\Stream-CCITT.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\Stream.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\Stream.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\StructElement.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\StructElement.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\StructTreeRoot.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\StructTreeRoot.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\TextOutputDev.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\TextOutputDev.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\UTF.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\UTF.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\UnicodeCClassTables.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\UnicodeCClassTables.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\UnicodeCompTables.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\UnicodeCompTables.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\UnicodeDecompTables.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\UnicodeDecompTables.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\UnicodeMap.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\UnicodeMap.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\UnicodeMapFuncs.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\UnicodeMapFuncs.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\UnicodeMapTables.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\UnicodeMapTables.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\UnicodeTypeTable.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\UnicodeTypeTable.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\ViewerPreferences.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\ViewerPreferences.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\XRef.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\XRef.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\cpp\\poppler-destination.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\cpp\\poppler-destination.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\cpp\\poppler-document.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\cpp\\poppler-document.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\cpp\\poppler-embedded-file.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\cpp\\poppler-embedded-file.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\cpp\\poppler-font-private.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\cpp\\poppler-font-private.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\cpp\\poppler-font.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\cpp\\poppler-font.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\cpp\\poppler-global.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\cpp\\poppler-global.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\cpp\\poppler-image.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\cpp\\poppler-image.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\cpp\\poppler-page-renderer.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\cpp\\poppler-page-renderer.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\cpp\\poppler-page-transition.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\cpp\\poppler-page-transition.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\cpp\\poppler-page.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\cpp\\poppler-page.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\cpp\\poppler-rectangle.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\cpp\\poppler-rectangle.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\cpp\\poppler-toc.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\cpp\\poppler-toc.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\cpp\\poppler-version.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\cpp\\poppler-version.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\cpp\\poppler_cpp_export.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\cpp\\poppler_cpp_export.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\fofi\\FoFiBase.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\fofi\\FoFiBase.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\fofi\\FoFiEncodings.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\fofi\\FoFiEncodings.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\fofi\\FoFiIdentifier.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\fofi\\FoFiIdentifier.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\fofi\\FoFiTrueType.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\fofi\\FoFiTrueType.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\fofi\\FoFiType1.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\fofi\\FoFiType1.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\fofi\\FoFiType1C.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\fofi\\FoFiType1C.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\glib\\poppler-action.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\glib\\poppler-action.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\glib\\poppler-annot.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\glib\\poppler-annot.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\glib\\poppler-attachment.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\glib\\poppler-attachment.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\glib\\poppler-date.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\glib\\poppler-date.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\glib\\poppler-document.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\glib\\poppler-document.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\glib\\poppler-enums.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\glib\\poppler-enums.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\glib\\poppler-features.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\glib\\poppler-features.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\glib\\poppler-form-field.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\glib\\poppler-form-field.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\glib\\poppler-layer.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\glib\\poppler-layer.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\glib\\poppler-macros.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\glib\\poppler-macros.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\glib\\poppler-media.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\glib\\poppler-media.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\glib\\poppler-movie.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\glib\\poppler-movie.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\glib\\poppler-page.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\glib\\poppler-page.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\glib\\poppler-structure-element.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\glib\\poppler-structure-element.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\glib\\poppler.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\glib\\poppler.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\goo\\GooCheckedOps.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\goo\\GooCheckedOps.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\goo\\GooLikely.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\goo\\GooLikely.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\goo\\GooString.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\goo\\GooString.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\goo\\GooTimer.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\goo\\GooTimer.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\goo\\ImgWriter.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\goo\\ImgWriter.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\goo\\JpegWriter.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\goo\\JpegWriter.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\goo\\PNGWriter.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\goo\\PNGWriter.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\goo\\TiffWriter.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\goo\\TiffWriter.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\goo\\gdir.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\goo\\gdir.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\goo\\gfile.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\goo\\gfile.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\goo\\gmem.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\goo\\gmem.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\goo\\grandom.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\goo\\grandom.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\goo\\gstrtod.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\goo\\gstrtod.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\poppler-config.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\poppler-config.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\poppler_private_export.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\poppler_private_export.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\splash\\Splash.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\splash\\Splash.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\splash\\SplashBitmap.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\splash\\SplashBitmap.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\splash\\SplashClip.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\splash\\SplashClip.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\splash\\SplashErrorCodes.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\splash\\SplashErrorCodes.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\splash\\SplashFTFont.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\splash\\SplashFTFont.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\splash\\SplashFTFontEngine.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\splash\\SplashFTFontEngine.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\splash\\SplashFTFontFile.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\splash\\SplashFTFontFile.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\splash\\SplashFont.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\splash\\SplashFont.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\splash\\SplashFontEngine.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\splash\\SplashFontEngine.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\splash\\SplashFontFile.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\splash\\SplashFontFile.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\splash\\SplashFontFileID.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\splash\\SplashFontFileID.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\splash\\SplashGlyphBitmap.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\splash\\SplashGlyphBitmap.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\splash\\SplashMath.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\splash\\SplashMath.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\splash\\SplashPath.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\splash\\SplashPath.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\splash\\SplashPattern.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\splash\\SplashPattern.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\splash\\SplashScreen.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\splash\\SplashScreen.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\splash\\SplashState.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\splash\\SplashState.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\splash\\SplashTypes.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\splash\\SplashTypes.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\splash\\SplashXPath.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\splash\\SplashXPath.h',
    'DATA'),
   ('vendor\\poppler\\Library\\include\\poppler\\splash\\SplashXPathScanner.h',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\include\\poppler\\splash\\SplashXPathScanner.h',
    'DATA'),
   ('vendor\\poppler\\Library\\lib\\pkgconfig\\poppler-cpp.pc',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\lib\\pkgconfig\\poppler-cpp.pc',
    'DATA'),
   ('vendor\\poppler\\Library\\lib\\pkgconfig\\poppler-glib.pc',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\lib\\pkgconfig\\poppler-glib.pc',
    'DATA'),
   ('vendor\\poppler\\Library\\lib\\pkgconfig\\poppler.pc',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\lib\\pkgconfig\\poppler.pc',
    'DATA'),
   ('vendor\\poppler\\Library\\lib\\poppler-cpp.lib',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\lib\\poppler-cpp.lib',
    'DATA'),
   ('vendor\\poppler\\Library\\lib\\poppler-glib.lib',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\lib\\poppler-glib.lib',
    'DATA'),
   ('vendor\\poppler\\Library\\lib\\poppler.lib',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\lib\\poppler.lib',
    'DATA'),
   ('vendor\\poppler\\Library\\share\\man\\man1\\pdfattach.1',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\share\\man\\man1\\pdfattach.1',
    'DATA'),
   ('vendor\\poppler\\Library\\share\\man\\man1\\pdfdetach.1',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\share\\man\\man1\\pdfdetach.1',
    'DATA'),
   ('vendor\\poppler\\Library\\share\\man\\man1\\pdffonts.1',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\share\\man\\man1\\pdffonts.1',
    'DATA'),
   ('vendor\\poppler\\Library\\share\\man\\man1\\pdfimages.1',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\share\\man\\man1\\pdfimages.1',
    'DATA'),
   ('vendor\\poppler\\Library\\share\\man\\man1\\pdfinfo.1',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\share\\man\\man1\\pdfinfo.1',
    'DATA'),
   ('vendor\\poppler\\Library\\share\\man\\man1\\pdfseparate.1',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\share\\man\\man1\\pdfseparate.1',
    'DATA'),
   ('vendor\\poppler\\Library\\share\\man\\man1\\pdftocairo.1',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\share\\man\\man1\\pdftocairo.1',
    'DATA'),
   ('vendor\\poppler\\Library\\share\\man\\man1\\pdftohtml.1',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\share\\man\\man1\\pdftohtml.1',
    'DATA'),
   ('vendor\\poppler\\Library\\share\\man\\man1\\pdftoppm.1',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\share\\man\\man1\\pdftoppm.1',
    'DATA'),
   ('vendor\\poppler\\Library\\share\\man\\man1\\pdftops.1',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\share\\man\\man1\\pdftops.1',
    'DATA'),
   ('vendor\\poppler\\Library\\share\\man\\man1\\pdftotext.1',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\share\\man\\man1\\pdftotext.1',
    'DATA'),
   ('vendor\\poppler\\Library\\share\\man\\man1\\pdfunite.1',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\share\\man\\man1\\pdfunite.1',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\CMakeLists.txt',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\CMakeLists.txt',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\COPYING',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\COPYING',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\COPYING.adobe',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\COPYING.adobe',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\COPYING.gpl2',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\COPYING.gpl2',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\Makefile',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\Makefile',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\README',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\README',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\Adobe-CNS1-0',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\Adobe-CNS1-0',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\Adobe-CNS1-1',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\Adobe-CNS1-1',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\Adobe-CNS1-2',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\Adobe-CNS1-2',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\Adobe-CNS1-3',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\Adobe-CNS1-3',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\Adobe-CNS1-4',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\Adobe-CNS1-4',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\Adobe-CNS1-5',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\Adobe-CNS1-5',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\Adobe-CNS1-6',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\Adobe-CNS1-6',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\Adobe-CNS1-7',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\Adobe-CNS1-7',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\Adobe-CNS1-B5pc',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\Adobe-CNS1-B5pc',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\Adobe-CNS1-ETen-B5',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\Adobe-CNS1-ETen-B5',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\Adobe-CNS1-H-CID',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\Adobe-CNS1-H-CID',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\Adobe-CNS1-H-Host',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\Adobe-CNS1-H-Host',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\Adobe-CNS1-H-Mac',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\Adobe-CNS1-H-Mac',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\Adobe-CNS1-UCS2',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\Adobe-CNS1-UCS2',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\B5-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\B5-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\B5-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\B5-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\B5pc-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\B5pc-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\B5pc-UCS2',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\B5pc-UCS2',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\B5pc-UCS2C',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\B5pc-UCS2C',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\B5pc-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\B5pc-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\CNS-EUC-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\CNS-EUC-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\CNS-EUC-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\CNS-EUC-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\CNS1-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\CNS1-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\CNS1-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\CNS1-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\CNS2-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\CNS2-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\CNS2-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\CNS2-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\ETHK-B5-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\ETHK-B5-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\ETHK-B5-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\ETHK-B5-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\ETen-B5-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\ETen-B5-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\ETen-B5-UCS2',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\ETen-B5-UCS2',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\ETen-B5-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\ETen-B5-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\ETenms-B5-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\ETenms-B5-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\ETenms-B5-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\ETenms-B5-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\HKdla-B5-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\HKdla-B5-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\HKdla-B5-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\HKdla-B5-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\HKdlb-B5-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\HKdlb-B5-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\HKdlb-B5-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\HKdlb-B5-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\HKgccs-B5-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\HKgccs-B5-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\HKgccs-B5-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\HKgccs-B5-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\HKm314-B5-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\HKm314-B5-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\HKm314-B5-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\HKm314-B5-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\HKm471-B5-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\HKm471-B5-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\HKm471-B5-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\HKm471-B5-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\HKscs-B5-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\HKscs-B5-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\HKscs-B5-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\HKscs-B5-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\UCS2-B5pc',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\UCS2-B5pc',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\UCS2-ETen-B5',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\UCS2-ETen-B5',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\UniCNS-UCS2-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\UniCNS-UCS2-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\UniCNS-UCS2-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\UniCNS-UCS2-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\UniCNS-UTF16-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\UniCNS-UTF16-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\UniCNS-UTF16-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\UniCNS-UTF16-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\UniCNS-UTF32-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\UniCNS-UTF32-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\UniCNS-UTF32-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\UniCNS-UTF32-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\UniCNS-UTF8-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\UniCNS-UTF8-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\UniCNS-UTF8-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-CNS1\\UniCNS-UTF8-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\Adobe-GB1-0',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\Adobe-GB1-0',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\Adobe-GB1-1',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\Adobe-GB1-1',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\Adobe-GB1-2',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\Adobe-GB1-2',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\Adobe-GB1-3',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\Adobe-GB1-3',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\Adobe-GB1-4',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\Adobe-GB1-4',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\Adobe-GB1-5',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\Adobe-GB1-5',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\Adobe-GB1-GBK-EUC',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\Adobe-GB1-GBK-EUC',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\Adobe-GB1-GBpc-EUC',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\Adobe-GB1-GBpc-EUC',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\Adobe-GB1-H-CID',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\Adobe-GB1-H-CID',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\Adobe-GB1-H-Host',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\Adobe-GB1-H-Host',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\Adobe-GB1-H-Mac',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\Adobe-GB1-H-Mac',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\Adobe-GB1-UCS2',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\Adobe-GB1-UCS2',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\GB-EUC-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\GB-EUC-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\GB-EUC-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\GB-EUC-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\GB-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\GB-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\GB-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\GB-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\GBK-EUC-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\GBK-EUC-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\GBK-EUC-UCS2',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\GBK-EUC-UCS2',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\GBK-EUC-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\GBK-EUC-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\GBK2K-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\GBK2K-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\GBK2K-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\GBK2K-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\GBKp-EUC-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\GBKp-EUC-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\GBKp-EUC-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\GBKp-EUC-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\GBT-EUC-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\GBT-EUC-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\GBT-EUC-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\GBT-EUC-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\GBT-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\GBT-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\GBT-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\GBT-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\GBTpc-EUC-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\GBTpc-EUC-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\GBTpc-EUC-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\GBTpc-EUC-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\GBpc-EUC-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\GBpc-EUC-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\GBpc-EUC-UCS2',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\GBpc-EUC-UCS2',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\GBpc-EUC-UCS2C',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\GBpc-EUC-UCS2C',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\GBpc-EUC-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\GBpc-EUC-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\UCS2-GBK-EUC',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\UCS2-GBK-EUC',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\UCS2-GBpc-EUC',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\UCS2-GBpc-EUC',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\UniGB-UCS2-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\UniGB-UCS2-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\UniGB-UCS2-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\UniGB-UCS2-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\UniGB-UTF16-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\UniGB-UTF16-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\UniGB-UTF16-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\UniGB-UTF16-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\UniGB-UTF32-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\UniGB-UTF32-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\UniGB-UTF32-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\UniGB-UTF32-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\UniGB-UTF8-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\UniGB-UTF8-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\UniGB-UTF8-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-GB1\\UniGB-UTF8-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\78-EUC-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\78-EUC-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\78-EUC-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\78-EUC-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\78-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\78-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\78-RKSJ-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\78-RKSJ-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\78-RKSJ-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\78-RKSJ-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\78-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\78-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\78ms-RKSJ-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\78ms-RKSJ-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\78ms-RKSJ-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\78ms-RKSJ-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\83pv-RKSJ-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\83pv-RKSJ-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\90ms-RKSJ-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\90ms-RKSJ-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\90ms-RKSJ-UCS2',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\90ms-RKSJ-UCS2',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\90ms-RKSJ-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\90ms-RKSJ-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\90msp-RKSJ-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\90msp-RKSJ-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\90msp-RKSJ-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\90msp-RKSJ-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\90pv-RKSJ-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\90pv-RKSJ-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\90pv-RKSJ-UCS2',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\90pv-RKSJ-UCS2',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\90pv-RKSJ-UCS2C',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\90pv-RKSJ-UCS2C',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\90pv-RKSJ-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\90pv-RKSJ-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Add-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Add-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Add-RKSJ-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Add-RKSJ-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Add-RKSJ-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Add-RKSJ-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Add-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Add-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Adobe-Japan1-0',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Adobe-Japan1-0',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Adobe-Japan1-1',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Adobe-Japan1-1',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Adobe-Japan1-2',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Adobe-Japan1-2',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Adobe-Japan1-3',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Adobe-Japan1-3',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Adobe-Japan1-4',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Adobe-Japan1-4',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Adobe-Japan1-5',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Adobe-Japan1-5',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Adobe-Japan1-6',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Adobe-Japan1-6',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Adobe-Japan1-7',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Adobe-Japan1-7',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Adobe-Japan1-90ms-RKSJ',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Adobe-Japan1-90ms-RKSJ',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Adobe-Japan1-90pv-RKSJ',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Adobe-Japan1-90pv-RKSJ',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Adobe-Japan1-H-CID',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Adobe-Japan1-H-CID',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Adobe-Japan1-H-Host',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Adobe-Japan1-H-Host',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Adobe-Japan1-H-Mac',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Adobe-Japan1-H-Mac',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Adobe-Japan1-PS-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Adobe-Japan1-PS-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Adobe-Japan1-PS-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Adobe-Japan1-PS-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Adobe-Japan1-UCS2',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Adobe-Japan1-UCS2',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\EUC-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\EUC-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\EUC-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\EUC-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Ext-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Ext-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Ext-RKSJ-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Ext-RKSJ-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Ext-RKSJ-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Ext-RKSJ-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Ext-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Ext-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Hankaku',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Hankaku',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Hiragana',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Hiragana',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Hojo-EUC-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Hojo-EUC-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Hojo-EUC-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Hojo-EUC-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Hojo-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Hojo-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Hojo-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Hojo-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Katakana',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Katakana',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\NWP-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\NWP-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\NWP-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\NWP-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\RKSJ-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\RKSJ-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\RKSJ-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\RKSJ-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Roman',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\Roman',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UCS2-90ms-RKSJ',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UCS2-90ms-RKSJ',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UCS2-90pv-RKSJ',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UCS2-90pv-RKSJ',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniHojo-UCS2-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniHojo-UCS2-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniHojo-UCS2-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniHojo-UCS2-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniHojo-UTF16-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniHojo-UTF16-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniHojo-UTF16-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniHojo-UTF16-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniHojo-UTF32-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniHojo-UTF32-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniHojo-UTF32-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniHojo-UTF32-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniHojo-UTF8-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniHojo-UTF8-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniHojo-UTF8-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniHojo-UTF8-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniJIS-UCS2-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniJIS-UCS2-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniJIS-UCS2-HW-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniJIS-UCS2-HW-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniJIS-UCS2-HW-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniJIS-UCS2-HW-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniJIS-UCS2-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniJIS-UCS2-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniJIS-UTF16-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniJIS-UTF16-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniJIS-UTF16-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniJIS-UTF16-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniJIS-UTF32-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniJIS-UTF32-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniJIS-UTF32-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniJIS-UTF32-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniJIS-UTF8-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniJIS-UTF8-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniJIS-UTF8-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniJIS-UTF8-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniJIS2004-UTF16-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniJIS2004-UTF16-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniJIS2004-UTF16-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniJIS2004-UTF16-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniJIS2004-UTF32-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniJIS2004-UTF32-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniJIS2004-UTF32-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniJIS2004-UTF32-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniJIS2004-UTF8-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniJIS2004-UTF8-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniJIS2004-UTF8-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniJIS2004-UTF8-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniJISPro-UCS2-HW-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniJISPro-UCS2-HW-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniJISPro-UCS2-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniJISPro-UCS2-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniJISPro-UTF8-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniJISPro-UTF8-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniJISX0213-UTF32-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniJISX0213-UTF32-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniJISX0213-UTF32-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniJISX0213-UTF32-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniJISX02132004-UTF32-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniJISX02132004-UTF32-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniJISX02132004-UTF32-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\UniJISX02132004-UTF32-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\WP-Symbol',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan1\\WP-Symbol',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan2\\Adobe-Japan2-0',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Japan2\\Adobe-Japan2-0',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-KR\\Adobe-KR-0',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-KR\\Adobe-KR-0',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-KR\\Adobe-KR-1',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-KR\\Adobe-KR-1',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-KR\\Adobe-KR-2',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-KR\\Adobe-KR-2',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-KR\\Adobe-KR-3',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-KR\\Adobe-KR-3',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-KR\\Adobe-KR-4',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-KR\\Adobe-KR-4',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-KR\\Adobe-KR-5',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-KR\\Adobe-KR-5',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-KR\\Adobe-KR-6',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-KR\\Adobe-KR-6',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-KR\\Adobe-KR-7',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-KR\\Adobe-KR-7',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-KR\\Adobe-KR-8',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-KR\\Adobe-KR-8',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-KR\\Adobe-KR-9',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-KR\\Adobe-KR-9',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-KR\\Adobe-KR-UCS2',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-KR\\Adobe-KR-UCS2',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-KR\\UniAKR-UTF16-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-KR\\UniAKR-UTF16-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-KR\\UniAKR-UTF32-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-KR\\UniAKR-UTF32-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-KR\\UniAKR-UTF8-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-KR\\UniAKR-UTF8-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\Adobe-Korea1-0',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\Adobe-Korea1-0',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\Adobe-Korea1-1',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\Adobe-Korea1-1',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\Adobe-Korea1-2',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\Adobe-Korea1-2',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\Adobe-Korea1-H-CID',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\Adobe-Korea1-H-CID',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\Adobe-Korea1-H-Host',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\Adobe-Korea1-H-Host',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\Adobe-Korea1-H-Mac',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\Adobe-Korea1-H-Mac',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\Adobe-Korea1-KSCms-UHC',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\Adobe-Korea1-KSCms-UHC',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\Adobe-Korea1-KSCpc-EUC',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\Adobe-Korea1-KSCpc-EUC',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\Adobe-Korea1-UCS2',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\Adobe-Korea1-UCS2',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\KSC-EUC-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\KSC-EUC-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\KSC-EUC-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\KSC-EUC-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\KSC-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\KSC-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\KSC-Johab-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\KSC-Johab-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\KSC-Johab-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\KSC-Johab-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\KSC-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\KSC-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\KSCms-UHC-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\KSCms-UHC-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\KSCms-UHC-HW-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\KSCms-UHC-HW-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\KSCms-UHC-HW-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\KSCms-UHC-HW-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\KSCms-UHC-UCS2',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\KSCms-UHC-UCS2',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\KSCms-UHC-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\KSCms-UHC-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\KSCpc-EUC-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\KSCpc-EUC-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\KSCpc-EUC-UCS2',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\KSCpc-EUC-UCS2',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\KSCpc-EUC-UCS2C',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\KSCpc-EUC-UCS2C',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\KSCpc-EUC-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\KSCpc-EUC-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\UCS2-KSCms-UHC',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\UCS2-KSCms-UHC',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\UCS2-KSCpc-EUC',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\UCS2-KSCpc-EUC',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\UniKS-UCS2-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\UniKS-UCS2-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\UniKS-UCS2-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\UniKS-UCS2-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\UniKS-UTF16-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\UniKS-UTF16-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\UniKS-UTF16-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\UniKS-UTF16-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\UniKS-UTF32-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\UniKS-UTF32-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\UniKS-UTF32-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\UniKS-UTF32-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\UniKS-UTF8-H',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\UniKS-UTF8-H',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\UniKS-UTF8-V',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cMap\\Adobe-Korea1\\UniKS-UTF8-V',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cidToUnicode\\Adobe-CNS1',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cidToUnicode\\Adobe-CNS1',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cidToUnicode\\Adobe-GB1',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cidToUnicode\\Adobe-GB1',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cidToUnicode\\Adobe-Japan1',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cidToUnicode\\Adobe-Japan1',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\cidToUnicode\\Adobe-Korea1',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\cidToUnicode\\Adobe-Korea1',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\nameToUnicode\\Bulgarian',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\nameToUnicode\\Bulgarian',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\nameToUnicode\\Greek',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\nameToUnicode\\Greek',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\nameToUnicode\\Thai',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\nameToUnicode\\Thai',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\poppler-data.pc',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\poppler-data.pc',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\poppler-data.pc.in',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\poppler-data.pc.in',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\unicodeMap\\Big5',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\unicodeMap\\Big5',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\unicodeMap\\Big5ascii',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\unicodeMap\\Big5ascii',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\unicodeMap\\EUC-CN',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\unicodeMap\\EUC-CN',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\unicodeMap\\EUC-JP',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\unicodeMap\\EUC-JP',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\unicodeMap\\GBK',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\unicodeMap\\GBK',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\unicodeMap\\ISO-2022-CN',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\unicodeMap\\ISO-2022-CN',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\unicodeMap\\ISO-2022-JP',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\unicodeMap\\ISO-2022-JP',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\unicodeMap\\ISO-2022-KR',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\unicodeMap\\ISO-2022-KR',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\unicodeMap\\ISO-8859-6',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\unicodeMap\\ISO-8859-6',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\unicodeMap\\ISO-8859-7',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\unicodeMap\\ISO-8859-7',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\unicodeMap\\ISO-8859-8',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\unicodeMap\\ISO-8859-8',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\unicodeMap\\ISO-8859-9',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\unicodeMap\\ISO-8859-9',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\unicodeMap\\KOI8-R',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\unicodeMap\\KOI8-R',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\unicodeMap\\Latin2',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\unicodeMap\\Latin2',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\unicodeMap\\Shift-JIS',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\unicodeMap\\Shift-JIS',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\unicodeMap\\TIS-620',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\unicodeMap\\TIS-620',
    'DATA'),
   ('vendor\\poppler\\share\\poppler\\unicodeMap\\Windows-1255',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\share\\poppler\\unicodeMap\\Windows-1255',
    'DATA'),
   ('zlib.dll',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\zlib.dll',
    'BINARY'),
   ('zlib1.dll',
    'C:\\Users\\Santxs\\AppData\\Local\\Programs\\Python\\Python314\\DLLs\\zlib1.dll',
    'BINARY'),
   ('zstd.dll',
-   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\py\\Projetos\\Leitor '
+   'C:\\Users\\Santxs\\Desktop\\All\\Programação\\Projetos\\Leitor '
    'PDF\\vendor\\poppler\\Library\\bin\\zstd.dll',
    'BINARY')],)

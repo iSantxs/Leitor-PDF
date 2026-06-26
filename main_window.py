@@ -55,12 +55,27 @@ def _configurar_logging():
     logger.addHandler(handler)
     logger.setLevel(logging.INFO)
 
-    log_dir = Path(__file__).parent / "logs"
-    log_dir.mkdir(exist_ok=True)
+    import sys
+    if getattr(sys, 'frozen', False):
+        base_dir = Path(sys.executable).parent / "Configuracoes"
+    else:
+        base_dir = Path(__file__).parent / "Configuracoes"
+    log_dir = base_dir / "logs"
+    log_dir.mkdir(parents=True, exist_ok=True)
     file_handler = logging.FileHandler(log_dir / "processados.log", encoding="utf-8")
     file_handler.setFormatter(logging.Formatter("%(asctime)s  %(levelname)s  %(message)s"))
     logger.addHandler(file_handler)
 
+
+
+def resource_path(relative_path):
+    import sys
+    import os
+    try:
+        base_path = sys._MEIPASS
+    except Exception:
+        base_path = os.path.dirname(os.path.abspath(__file__))
+    return os.path.join(base_path, relative_path)
 
 class MainWindow(ctk.CTk):
     def __init__(self):
@@ -75,6 +90,10 @@ class MainWindow(ctk.CTk):
         self.minsize(900, 600)
         self._centralizar()
         self.configure(fg_color=C_BG)
+        try:
+            self.iconbitmap(resource_path("logo.ico"))
+        except Exception:
+            pass
 
         self._cfg = carregar_config()
         self._monitor = None
@@ -295,7 +314,12 @@ class MainWindow(ctk.CTk):
         return frame
 
     def _carregar_historico(self):
-        log_path = Path(__file__).parent / "logs" / "processados.log"
+        import sys
+        if getattr(sys, 'frozen', False):
+            base_dir = Path(sys.executable).parent / "Configuracoes"
+        else:
+            base_dir = Path(__file__).parent / "Configuracoes"
+        log_path = base_dir / "logs" / "processados.log"
         if log_path.exists():
             try:
                 with open(log_path, encoding="utf-8") as f: conteudo = f.read()
@@ -310,7 +334,13 @@ class MainWindow(ctk.CTk):
         self._historico_box.delete("1.0", "end")
         self._historico_box.insert("1.0", "(histórico limpo)")
         self._historico_box.configure(state="disabled")
-        log_path = Path(__file__).parent / "logs" / "processados.log"
+        
+        import sys
+        if getattr(sys, 'frozen', False):
+            base_dir = Path(sys.executable).parent / "Configuracoes"
+        else:
+            base_dir = Path(__file__).parent / "Configuracoes"
+        log_path = base_dir / "logs" / "processados.log"
         try: log_path.write_text("", encoding="utf-8")
         except Exception: pass
 

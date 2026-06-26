@@ -1,0 +1,67 @@
+{
+  "configurado": true,
+  "pasta_entrada": "C:/Users/Santxs/Desktop",
+  "pasta_comprovantes": "C:/Users/Santxs/Desktop",
+  "pasta_erros": "C:/Users/Santxs/Desktop",
+  "padroes": {
+    "codigo_pedido": [
+      "Pedido:",
+      "Nº Pedido:",
+      "No. Pedido:",
+      "Cod. Pedido:",
+      "Código do Pedido:",
+      "Numero do Pedido:"
+    ],
+    "setor": [
+      "Setor:",
+      "Departamento:",
+      "Dep.:",
+      "Area:",
+      "Área:"
+    ],
+    "data": [
+      "Data:",
+      "Data do Pedido:",
+      "Dt.:",
+      "Data de Emissão:",
+      "Emitido em:"
+    ]
+  },
+  "formato_nome_arquivo": "{pedido} {setor} {data}",
+  "idioma_ocr": "por+eng",
+  "dpi_ocr": 300,
+  "notificacoes": true,
+  "iniciar_monitorando": false,
+  "tesseract_cmd": "C:\\Users\\nathan.barbosa\\AppData\\Local\\Programs\\Tesseract-OCR\\tesseract.exe",
+  "organizar_por_data": true,
+  "abreviacoes_setor": {
+    "farmacia- angra": "CAF",
+    "farmacia litoral": "CAF SET",
+    "farmacia satelite pa- angra": "PA CAF",
+    "unidades de internacao litoral": "UI",
+    "hospitalidade litoral": "HOSP",
+    "kanban cti": "CTI",
+    "kanban centro cirurgico": "CCG",
+    "atendimento litoral": "ATEND",
+    "cme litoral": "CME",
+    "nutricao litoral": "NUTRI",
+    "higienizacao litoral": "HIGI",
+    "imagem- angra": "IMG",
+    "mamografia litoral": "MAMO",
+    "tomografia litoral": "TOMO",
+    "radiologia litoral": "RADIO",
+    "ultrassonografia litoral": "ULTRA",
+    "ortopedia- angra": "ORTO",
+    "pa litoral": "PA SET",
+    "kanban laboratorio": "LAB",
+    "laboratorio litoral": "LAB SET",
+    "manutencao litoral": "MANU",
+    "financeiro litoral": "FINANC",
+    "servicos administrativos litoral": "ADM",
+    "almoxarifado litoral": "ALMOX SET",
+    "central de opme litoral": "OPME",
+    "supervisao assistencial litoral": "SUP. ASSIS.",
+    "ambulatorio litoral": "AMBU",
+    "endoscopia litoral": "ENDO"
+  }
+}
