@@ -28,7 +28,6 @@ def sanitizar(texto: str) -> str:
 def _obter_ano_mes(data_str: str):
     """Extrai ano e mês da string de data (qualquer separador: - / _)."""
     try:
-        import re
         partes = re.split(r'[-/_]', data_str)
         if len(partes) == 3:
             mes = int(partes[1])
@@ -41,7 +40,6 @@ def _obter_ano_mes(data_str: str):
     return "Desconhecido", "Desconhecido"
 
 def limpar_str(s: str) -> str:
-    import re
     s = remover_acentos(s)
     return re.sub(r'\s+', ' ', s).strip().lower()
 

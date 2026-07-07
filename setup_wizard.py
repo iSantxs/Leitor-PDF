@@ -7,18 +7,10 @@ import tkinter as tk
 from tkinter import filedialog, messagebox
 import customtkinter as ctk
 from pathlib import Path
-from config_manager import carregar_config, salvar_config
+from config_manager import carregar_config, salvar_config, resource_path
 
 
 
-def resource_path(relative_path):
-    import sys
-    import os
-    try:
-        base_path = sys._MEIPASS
-    except Exception:
-        base_path = os.path.dirname(os.path.abspath(__file__))
-    return os.path.join(base_path, relative_path)
 
 class SetupWizard(ctk.CTkToplevel):
     """Janela de configuração inicial em 3 etapas."""

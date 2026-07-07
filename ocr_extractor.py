@@ -7,10 +7,21 @@ import re
 import os
 import sys
 import logging
+import subprocess
 from pathlib import Path
 from typing import Optional, Dict
 
 logger = logging.getLogger(__name__)
+
+# --- PATCH PARA OCULTAR JANELA DO CMD NO WINDOWS (Tesseract e Poppler) ---
+if os.name == 'nt':
+    _original_popen = subprocess.Popen
+    def _custom_popen(*args, **kwargs):
+        if 'creationflags' not in kwargs:
+            kwargs['creationflags'] = subprocess.CREATE_NO_WINDOW
+        return _original_popen(*args, **kwargs)
+    subprocess.Popen = _custom_popen
+# -------------------------------------------------------------------------
 
 from config_manager import carregar_config
 
@@ -101,11 +112,10 @@ def _extrair_modulos(texto_completo):
         match_forn = re.search(r"(?:Fornecedor|Fomacador|Fomecedor|Fome)[\W_]{0,8}\d*\s*([A-Za-zÀ-ÿ]+)", texto_completo, re.IGNORECASE)
         match_data = re.search(r"Em[\W_]{0,5}(\d{2}/\d{2}(?:/\d{2,4})?)", texto_completo, re.IGNORECASE)
 
-        if match_cod and match_forn and match_data:
-            codigo = match_cod.group(1).strip()
-            fornecedor = _limpar_nome_arquivo(match_forn.group(1).upper())
-            data = _formatar_data(match_data.group(1))
-            return codigo, f"EMP {fornecedor}", data
+        codigo = match_cod.group(1).strip() if match_cod else None
+        fornecedor = f"EMP {_limpar_nome_arquivo(match_forn.group(1).upper())}" if match_forn else None
+        data = _formatar_data(match_data.group(1)) if match_data else None
+        return codigo, fornecedor, data
 
     # 3. MÓDULO: ENTRADA (Oncológicos / Controlados)
     if "DOCUMENTO DE ENTRADA" in texto_upper or "ENTRADAS DE PRODUTOS" in texto_upper or "ONCOPROD" in texto_upper or "CRISTALIA" in texto_upper:
@@ -118,11 +128,14 @@ def _extrair_modulos(texto_completo):
         if not match_data:
             match_data = re.search(r"\b(\d{2}/\d{2}/\d{2,4})\b", texto_completo)
 
-        if match_cod and match_estoque and match_data:
-            codigo = match_cod.group(1).strip()
+        codigo = match_cod.group(1).strip() if match_cod else None
+        if match_estoque:
             est = match_estoque.group(1).upper()
             destino = "MAT-MED" if "MAT" in est else "CONTROL" if "FARMACIA" in est else "ENTRADA"
-            return codigo, destino, _formatar_data(match_data.group(1))
+        else:
+            destino = None
+        data = _formatar_data(match_data.group(1)) if match_data else None
+        return codigo, destino, data
 
     # 4. MÓDULO: SAÍDA / TRANSFERÊNCIA POR SETOR
     match_cod = re.search(r"[Cçc]?[oó0]d\.?[\W_]{0,5}Solic[\s\S]{1,60}?(\d{6,9})", texto_completo, re.IGNORECASE)
@@ -143,12 +156,9 @@ def _extrair_modulos(texto_completo):
     elif match_estoque and match_estoque.group(1).strip():
         destino_bruto = match_estoque.group(1)
 
-    if match_cod and destino_bruto and match_data:
-        codigo = match_cod.group(1).strip()
-        data = _formatar_data(match_data.group(1))
-        return codigo, destino_bruto, data
-
-    return None, None, None
+    codigo = match_cod.group(1).strip() if match_cod else None
+    data = _formatar_data(match_data.group(1)) if match_data else None
+    return codigo, destino_bruto, data
 
 # ---------------------------------------------------------------------------
 # Extração principal
@@ -158,7 +168,7 @@ def extrair_dados_pdf(
     caminho_pdf: str,
     padroes: Dict[str, list],
     idioma: str = "por+eng",
-    dpi: int = 300,
+    dpi: int = 400, # DPI aumentado para 400 para melhorar leitura de textos finos
 ) -> Dict[str, Optional[str]]:
     
     try:
@@ -199,8 +209,21 @@ def extrair_dados_pdf(
         try:
             imagens = convert_from_path(caminho_pdf, **convert_kwargs)
             texto_ocr = ""
+            
+            from PIL import ImageEnhance
             for img in imagens:
-                texto_ocr += pytesseract.image_to_string(img, lang=idioma, config="--psm 3 --oem 3") + "\n"
+                # Pré-processamento: converter para tons de cinza e dobrar o contraste
+                img_gray = img.convert("L")
+                img_contrast = ImageEnhance.Contrast(img_gray).enhance(2.5) # Contraste alto para papéis finos/claros
+                
+                texto = pytesseract.image_to_string(img_contrast, lang=idioma, config="--psm 3 --oem 3")
+                
+                # Se encontrou muito pouco texto, tenta o modo 11 (Sparse text)
+                if len(texto.strip()) < 50:
+                    texto = pytesseract.image_to_string(img_contrast, lang=idioma, config="--psm 11 --oem 3")
+                    
+                texto_ocr += texto + "\n"
+                
             texto_completo = texto_ocr
             cod, seto, dt = _extrair_modulos(texto_completo)
         except Exception as exc:

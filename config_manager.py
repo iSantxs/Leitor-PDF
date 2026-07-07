@@ -9,6 +9,15 @@ import sys
 from pathlib import Path
 from typing import Any, Dict
 
+
+def resource_path(relative_path: str) -> str:
+    """Retorna o caminho absoluto de um recurso, compatível com PyInstaller."""
+    try:
+        base_path = sys._MEIPASS
+    except AttributeError:
+        base_path = os.path.dirname(os.path.abspath(__file__))
+    return os.path.join(base_path, relative_path)
+
 # Caminho do arquivo de configuração (fica ao lado do executável / script)
 if getattr(sys, 'frozen', False):
     BASE_DIR = Path(sys.executable).parent / "Configuracoes"
@@ -55,7 +64,7 @@ DEFAULT_CONFIG: Dict[str, Any] = {
     # Variáveis disponíveis: {pedido}, {setor}, {data}
     "formato_nome_arquivo": "{pedido} {setor} {data}",
     "idioma_ocr": "por+eng",   # Idioma do Tesseract (por = português, eng = inglês)
-    "dpi_ocr": 300,             # DPI para conversão de PDF para imagem (300 = boa qualidade)
+    "dpi_ocr": 400,             # DPI para conversão de PDF para imagem (400 = boa qualidade para textos finos)
     "notificacoes": True,       # Notificações toast do Windows
     "iniciar_monitorando": False, # Iniciar monitoramento automaticamente ao abrir
     "tesseract_cmd": "",              # Vazio = deteccao automatica pelo sistema

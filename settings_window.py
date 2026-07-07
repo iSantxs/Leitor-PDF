@@ -6,7 +6,7 @@ Permite alterar pastas, padrões de OCR e preferências.
 import tkinter as tk
 from tkinter import filedialog, messagebox
 import customtkinter as ctk
-from config_manager import carregar_config, salvar_config
+from config_manager import carregar_config, salvar_config, resource_path
 
 # Cores do Light Theme
 C_BG = "#f4f7f6"
@@ -17,14 +17,7 @@ C_TEXT = "#333333"
 C_TEXT_MUTED = "#777777"
 
 
-def resource_path(relative_path):
-    import sys
-    import os
-    try:
-        base_path = sys._MEIPASS
-    except Exception:
-        base_path = os.path.dirname(os.path.abspath(__file__))
-    return os.path.join(base_path, relative_path)
+
 
 class SettingsWindow(ctk.CTkToplevel):
     """Diálogo de configurações com abas."""
@@ -50,7 +43,7 @@ class SettingsWindow(ctk.CTkToplevel):
         self._v_saida      = tk.StringVar(value=self._cfg.get("pasta_comprovantes", ""))
         self._v_erros      = tk.StringVar(value=self._cfg.get("pasta_erros", ""))
         self._v_formato    = tk.StringVar(value=self._cfg.get("formato_nome_arquivo", "{pedido} {setor} {data}"))
-        self._v_dpi        = tk.StringVar(value=str(self._cfg.get("dpi_ocr", 300)))
+        self._v_dpi        = tk.StringVar(value=str(self._cfg.get("dpi_ocr", 400)))
         self._v_idioma     = tk.StringVar(value=self._cfg.get("idioma_ocr", "por+eng"))
         self._v_notif      = tk.BooleanVar(value=self._cfg.get("notificacoes", True))
         self._v_autostart  = tk.BooleanVar(value=self._cfg.get("iniciar_monitorando", False))

@@ -16,7 +16,7 @@ from pathlib import Path
 import tkinter as tk
 import customtkinter as ctk
 
-from config_manager import carregar_config, config_valida
+from config_manager import carregar_config, config_valida, resource_path
 from ocr_extractor import extrair_dados_pdf, tesseract_disponivel
 from file_organizer import organizar_arquivo
 from setup_wizard import SetupWizard
@@ -27,7 +27,7 @@ logger = logging.getLogger(__name__)
 
 # Fila para comunicação thread-safe entre OCR e GUI
 _fila_log = queue.Queue()
-_fila_dialog = queue.Queue()  # Para sincronizar o popup do Colaborador
+_lock_contadores = threading.Lock()  # Protege incrementos paralelos dos contadores
 
 # Cores Light Theme
 C_BG = "#f4f7f6"
@@ -68,18 +68,12 @@ def _configurar_logging():
 
 
 
-def resource_path(relative_path):
-    import sys
-    import os
-    try:
-        base_path = sys._MEIPASS
-    except Exception:
-        base_path = os.path.dirname(os.path.abspath(__file__))
-    return os.path.join(base_path, relative_path)
+
 
 class CorrecaoManualWindow(ctk.CTkToplevel):
-    def __init__(self, parent, caminho_arquivo: str, dados_extraidos: dict, cfg: dict, fila_retorno):
+    def __init__(self, parent, caminho_arquivo: str, dados_extraidos: dict, cfg: dict, fila_retorno, ao_fechar=None):
         super().__init__(parent)
+        self._ao_fechar = ao_fechar
         self.title("Correção Manual - LeitorPDF")
         # Janela maior para suportar proporção A4 e zoom
         self.geometry("1100x700")
@@ -198,9 +192,9 @@ class CorrecaoManualWindow(ctk.CTkToplevel):
         self.bind("<Return>", lambda e: self._salvar())
 
     def _render_pdf(self):
+        import fitz
         try:
             if not self.doc:
-                import fitz
                 self.doc = fitz.open(self.caminho_arquivo)
                 self.page = self.doc.load_page(0)
             
@@ -257,6 +251,7 @@ class CorrecaoManualWindow(ctk.CTkToplevel):
             self.doc.close()
             
         self.grab_release()
+        if hasattr(self, '_ao_fechar') and self._ao_fechar: self._ao_fechar()
         self.destroy()
 
     def _cancelar(self):
@@ -266,6 +261,7 @@ class CorrecaoManualWindow(ctk.CTkToplevel):
             self.doc.close()
             
         self.grab_release()
+        if hasattr(self, '_ao_fechar') and self._ao_fechar: self._ao_fechar()
         self.destroy()
 class MainWindow(ctk.CTk):
     def __init__(self):
@@ -596,7 +592,7 @@ class MainWindow(ctk.CTk):
                 return True
         return False
 
-    def _processar_arquivo_sincrono(self, caminho: str):
+    def _processar_arquivo_sincrono(self, caminho: str, fila_dialog: queue.Queue):
         if not self._verificar_trava(caminho):
             _fila_log.put({"tipo": "log", "msg": f"⏳ Arquivo bloqueado pelo scanner (aguardando...): {Path(caminho).name}", "nivel": "WARNING"})
             return
@@ -605,24 +601,24 @@ class MainWindow(ctk.CTk):
         try:
             dados = extrair_dados_pdf(
                 caminho,
-                padroes=self._cfg["padroes"],
+                padroes=self._cfg.get("padroes", {}),
                 idioma=self._cfg.get("idioma_ocr", "por+eng"),
-                dpi=self._cfg.get("dpi_ocr", 300),
+                dpi=self._cfg.get("dpi_ocr", 400),
             )
             
             # Intervenção Manual
             if dados.get("setor") == "ETIQUETAGEM":
-                _fila_log.put({"tipo": "pedir_colaborador", "arquivo": caminho})
-                colab = _fila_dialog.get() # Bloqueia até a UI responder
+                _fila_log.put({"tipo": "pedir_colaborador", "arquivo": caminho, "fila": fila_dialog})
+                colab = fila_dialog.get() # Bloqueia até a UI responder
                 if not colab: colab = "DESCONHECIDO"
                 dados["colaborador"] = colab
             else:
                 campos_req = {"setor": "Setor", "codigo_pedido": "Código do Pedido", "data": "Data"}
                 faltando = [k for k in campos_req.keys() if not dados.get(k)]
                 if faltando:
-                    _fila_log.put({"tipo": "pedir_correcao_manual", "arquivo": caminho, "dados": dados})
+                    _fila_log.put({"tipo": "pedir_correcao_manual", "arquivo": caminho, "dados": dados, "fila": fila_dialog})
                     try:
-                        resp = _fila_dialog.get(timeout=300)  # timeout de 5 minutos
+                        resp = fila_dialog.get(timeout=300)  # timeout de 5 minutos
                     except queue.Empty:
                         # Janela fechou sem resposta (crash ou timeout) → trata como cancelado
                         resp = None
@@ -632,20 +628,23 @@ class MainWindow(ctk.CTk):
             resultado = organizar_arquivo(caminho, dados, self._cfg)
 
             if resultado["sucesso"]:
-                self._contadores["sucesso"] += 1
-                self._contadores["total"] += 1
+                with _lock_contadores:
+                    self._contadores["sucesso"] += 1
+                    self._contadores["total"] += 1
                 _fila_log.put({"tipo": "log", "msg": resultado["mensagem"], "nivel": "SUCESSO"})
                 self._notificar(f"✓ {resultado.get('nome_final','')}", resultado.get("setor", ""))
             else:
-                self._contadores["erro"] += 1
-                self._contadores["total"] += 1
+                with _lock_contadores:
+                    self._contadores["erro"] += 1
+                    self._contadores["total"] += 1
                 _fila_log.put({"tipo": "log", "msg": resultado["mensagem"], "nivel": "WARNING"})
 
-            _fila_log.put({"tipo": "contadores", "dados": self._contadores})
+            _fila_log.put({"tipo": "contadores", "dados": self._contadores.copy()})
 
         except Exception as exc:
             _fila_log.put({"tipo": "log", "msg": f"❌ Erro: {exc}", "nivel": "ERROR"})
-            self._contadores["erro"] += 1
+            with _lock_contadores:
+                self._contadores["erro"] += 1
             
             try:
                 import shutil
@@ -662,7 +661,8 @@ class MainWindow(ctk.CTk):
                 pass
 
     def _processar_pdf_em_background(self, caminho: str):
-        threading.Thread(target=self._processar_arquivo_sincrono, args=(caminho,), daemon=True).start()
+        q = queue.Queue()
+        threading.Thread(target=self._processar_arquivo_sincrono, args=(caminho, q), daemon=True).start()
 
     def _processar_lote_agora(self):
         pasta = self._cfg.get("pasta_entrada", "")
@@ -680,11 +680,15 @@ class MainWindow(ctk.CTk):
         
         def _worker():
             try:
-                for arquivo in arquivos:
-                    if not arquivo.exists(): continue
-                    self._log_gui(f"Processando lote: {arquivo.name}", "info")
-                    self._processar_arquivo_sincrono(str(arquivo))
-                    time.sleep(0.5)
+                import concurrent.futures
+                with concurrent.futures.ThreadPoolExecutor(max_workers=5) as executor:
+                    def task(arquivo):
+                        if not arquivo.exists(): return
+                        self._log_gui(f"Processando lote: {arquivo.name}", "info")
+                        q = queue.Queue()
+                        self._processar_arquivo_sincrono(str(arquivo), q)
+                        
+                    list(executor.map(task, arquivos))
                     
                 self._log_gui("✅ Lote Concluído!", "sucesso")
             finally:
@@ -704,16 +708,26 @@ class MainWindow(ctk.CTk):
                     c = item["dados"]
                     self._card_sucesso.configure(text=str(c["sucesso"]))
                     self._card_erro.configure(text=str(c["erro"]))
-                elif item.get("tipo") == "pedir_colaborador":
-                    arquivo = item["arquivo"]
-                    nome = Path(arquivo).name
-                    dialog = ctk.CTkInputDialog(text=f"Etiquetagem detectada.\nQual o nome do Colaborador?\nArquivo: {nome}", title="Inserir Colaborador")
-                    res = dialog.get_input()
-                    _fila_dialog.put(res)
-                elif item.get("tipo") == "pedir_correcao_manual":
-                    arquivo = item["arquivo"]
-                    dados = item["dados"]
-                    CorrecaoManualWindow(self, arquivo, dados, self._cfg, _fila_dialog)
+                elif item.get("tipo") in ("pedir_colaborador", "pedir_correcao_manual"):
+                    if getattr(self, "_dialog_aberto", False):
+                        _fila_log.put(item)
+                        break
+                        
+                    self._dialog_aberto = True
+                    if item.get("tipo") == "pedir_colaborador":
+                        arquivo = item["arquivo"]
+                        fila_resp = item["fila"]
+                        nome = Path(arquivo).name
+                        dialog = ctk.CTkInputDialog(text=f"Etiquetagem detectada.\nQual o nome do Colaborador?\nArquivo: {nome}", title="Inserir Colaborador")
+                        res = dialog.get_input()
+                        fila_resp.put(res)
+                        self._dialog_aberto = False
+                    else:
+                        arquivo = item["arquivo"]
+                        dados = item["dados"]
+                        fila_resp = item["fila"]
+                        def _fechou(): self._dialog_aberto = False
+                        CorrecaoManualWindow(self, arquivo, dados, self._cfg, fila_resp, ao_fechar=_fechou)
                 elif item.get("tipo") == "log":
                     msg = item.get("msg", "")
                     nivel = item.get("nivel", "INFO").upper()
@@ -722,6 +736,10 @@ class MainWindow(ctk.CTk):
                     linha = f"[{hora}] {msg}\n"
 
                     self._log_box.configure(state="normal")
+                    # Limitar a 500 linhas para evitar lentidão em lotes grandes
+                    num_linhas = int(self._log_box.index("end-1c").split(".")[0])
+                    if num_linhas > 500:
+                        self._log_box.delete("1.0", "51.0")  # Remove 50 linhas antigas
                     self._log_box.insert("end", linha)
                     start = self._log_box.index("end - 2 lines")
                     end   = self._log_box.index("end - 1 char")
