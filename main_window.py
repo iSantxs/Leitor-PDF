@@ -70,6 +70,194 @@ def _configurar_logging():
 
 
 
+
+class EtiquetagemWindow(ctk.CTkToplevel):
+    def __init__(self, parent, caminho_arquivo: str, dados_extraidos: dict, cfg: dict, fila_retorno, ao_fechar=None):
+        super().__init__(parent)
+        self.title("Registrar Etiquetagem")
+        self.geometry("900x550")
+        
+        # Centralizar
+        self.update_idletasks()
+        x = parent.winfo_rootx() + (parent.winfo_width() // 2) - 450
+        y = parent.winfo_rooty() + (parent.winfo_height() // 2) - 275
+        self.geometry(f"+{x}+{y}")
+        
+        self.transient(parent)
+        self.grab_set()
+        
+        self.caminho_arquivo = caminho_arquivo
+        self._dados = dados_extraidos or {}
+        self._cfg = cfg
+        self._retorno = fila_retorno
+        self._ao_fechar = ao_fechar
+        self.doc = None
+        self.page = None
+
+        self.configure(fg_color=C_BG)
+        
+        main_frame = ctk.CTkFrame(self, fg_color="transparent")
+        main_frame.pack(fill="both", expand=True, padx=20, pady=20)
+        
+        # Left Column: PDF Preview
+        self.left_frame = ctk.CTkFrame(main_frame, fg_color="#e0e5e3", width=420)
+        self.left_frame.pack(side="left", fill="y", expand=True, padx=(0, 10))
+        self.left_frame.pack_propagate(False)
+        
+        self.lbl_pdf = ctk.CTkLabel(self.left_frame, text="Carregando PDF...")
+        self.lbl_pdf.pack(expand=True, fill="both", padx=5, pady=5)
+        
+        self.after(100, self._render_pdf)
+
+        # Right Column: Form
+        right_frame = ctk.CTkFrame(main_frame, width=400, fg_color="transparent")
+        right_frame.pack(side="right", fill="y", padx=10)
+        
+        nome_arq = __import__('pathlib').Path(caminho_arquivo).name
+        ctk.CTkLabel(right_frame, text="🏷️ Registro de Etiquetagem", font=ctk.CTkFont("Segoe UI", 18, "bold"), text_color="#008a4f").pack(pady=(10,5))
+        
+        lbl_nome = ctk.CTkLabel(right_frame, text=f"Arquivo: {nome_arq}", font=ctk.CTkFont("Segoe UI", 12), text_color="#7f8c8d", wraplength=380)
+        lbl_nome.pack(pady=(0,20))
+
+        frame_form = ctk.CTkFrame(right_frame, fg_color="transparent")
+        frame_form.pack(fill="x")
+
+        ctk.CTkLabel(frame_form, text="Nome do Colaborador:", font=ctk.CTkFont("Segoe UI", 12, "bold")).pack(anchor="w")
+        
+        opcoes_colaboradores = self._cfg.get("colaboradores_etiquetagem", ["Nathan Barbosa", "Ithalo Dias", "Alex Junior", "Luigi Ribeiro", "Dimitri Reis"])
+        self.entry_nome = ctk.CTkOptionMenu(
+            frame_form,
+            values=opcoes_colaboradores,
+            width=380, height=35,
+            fg_color="#008a4f", button_color="#006237", button_hover_color="#004a29"
+        )
+        self.entry_nome.pack(pady=(0, 15))
+        
+        colab_atual = self._dados.get("colaborador", "")
+        if colab_atual and colab_atual in opcoes_colaboradores:
+            self.entry_nome.set(colab_atual)
+        else:
+            self.entry_nome.set(opcoes_colaboradores[0] if opcoes_colaboradores else "")
+
+        ctk.CTkLabel(frame_form, text="Data da Etiquetagem:", font=ctk.CTkFont("Segoe UI", 12, "bold")).pack(anchor="w")
+        
+        frame_data = ctk.CTkFrame(frame_form, fg_color="transparent")
+        frame_data.pack(fill="x", pady=(0, 20))
+        
+        self.entry_data = ctk.CTkEntry(frame_data, width=330, height=35, placeholder_text="DD/MM/AAAA")
+        self.entry_data.pack(side="left")
+        if self._dados.get("data") and self._dados.get("data") != "SEM_DATA":
+            # Formato vem como YYYY-MM-DD
+            try:
+                dt = self._dados["data"]
+                # Caso a data já venha pronta
+                parts = dt.split("-")
+                if len(parts) == 3:
+                    self.entry_data.insert(0, f"{parts[2]}/{parts[1]}/{parts[0]}")
+                else:
+                    self.entry_data.insert(0, dt)
+            except:
+                self.entry_data.insert(0, self._dados["data"])
+            
+        btn_calendario = ctk.CTkButton(
+            frame_data, text="📅", width=40, height=35,
+            fg_color="#008a4f", hover_color="#006237",
+            command=self._abrir_calendario
+        )
+        btn_calendario.pack(side="left", padx=(10, 0))
+
+        frame_btn = ctk.CTkFrame(right_frame, fg_color="transparent")
+        frame_btn.pack(fill="x", side="bottom", pady=20)
+        
+        btn_salvar = ctk.CTkButton(
+            frame_btn, text="Confirmar", width=180, height=40,
+            fg_color="#008a4f", hover_color="#006237", font=ctk.CTkFont("Segoe UI", 13, "bold"),
+            command=self._salvar
+        )
+        btn_salvar.pack(side="left")
+
+        btn_cancelar = ctk.CTkButton(
+            frame_btn, text="Cancelar", width=180, height=40,
+            fg_color="#e74c3c", hover_color="#c0392b", font=ctk.CTkFont("Segoe UI", 13, "bold"),
+            command=self._cancelar
+        )
+        btn_cancelar.pack(side="right")
+        
+        self.protocol("WM_DELETE_WINDOW", self._cancelar)
+        self.bind("<Return>", lambda e: self._salvar())
+
+    def _render_pdf(self):
+        import fitz
+        try:
+            if not self.doc:
+                self.doc = fitz.open(self.caminho_arquivo)
+                self.page = self.doc.load_page(0)
+            
+            from PIL import Image
+            mat = fitz.Matrix(1.5, 1.5)
+            pix = self.page.get_pixmap(matrix=mat)
+            img = Image.frombytes("RGB", [pix.width, pix.height], pix.samples)
+            
+            ctk_img = ctk.CTkImage(light_image=img, dark_image=img, size=(pix.width//1.5, pix.height//1.5))
+            self.lbl_pdf.configure(image=ctk_img, text="")
+        except Exception as e:
+            self.lbl_pdf.configure(text=f"Erro ao carregar PDF:\n{e}")
+
+    def _abrir_calendario(self):
+        try:
+            import tkinter as tk
+            from tkcalendar import Calendar
+            
+            top = tk.Toplevel(self)
+            top.title("Calendário")
+            top.resizable(False, False)
+            top.transient(self)
+            top.grab_set()
+            
+            self.update_idletasks()
+            x = self.winfo_rootx() + (self.winfo_width() // 2) - 125
+            y = self.winfo_rooty() + (self.winfo_height() // 2) - 125
+            top.geometry(f"+{x}+{y}")
+            
+            cal = Calendar(top, selectmode="day", date_pattern="dd/mm/yyyy",
+                           background="#008a4f", foreground="white", borderwidth=2)
+            cal.pack(pady=20, expand=True, fill="both")
+            
+            def _selecionar():
+                data_sel = cal.get_date()
+                self.entry_data.delete(0, "end")
+                self.entry_data.insert(0, data_sel)
+                top.grab_release()
+                top.destroy()
+                
+            tk.Button(top, text="Confirmar", command=_selecionar, bg="#008a4f", fg="white", font=("Segoe UI", 10, "bold")).pack(pady=10)
+        except Exception as e:
+            print("Erro ao abrir calendário:", e)
+
+    def _salvar(self):
+        self._dados["colaborador"] = self.entry_nome.get()
+        self._dados["data"] = self.entry_data.get()
+            
+        self._retorno.put(self._dados)
+        
+        if self.doc:
+            self.doc.close()
+            
+        self.grab_release()
+        if hasattr(self, "_ao_fechar") and self._ao_fechar: self._ao_fechar()
+        self.destroy()
+
+    def _cancelar(self):
+        self._retorno.put(None)
+        
+        if self.doc:
+            self.doc.close()
+            
+        self.grab_release()
+        if hasattr(self, "_ao_fechar") and self._ao_fechar: self._ao_fechar()
+        self.destroy()
+
+
 class CorrecaoManualWindow(ctk.CTkToplevel):
     def __init__(self, parent, caminho_arquivo: str, dados_extraidos: dict, cfg: dict, fila_retorno, ao_fechar=None):
         super().__init__(parent)
@@ -608,10 +796,12 @@ class MainWindow(ctk.CTk):
             
             # Intervenção Manual
             if dados.get("setor") == "ETIQUETAGEM":
-                _fila_log.put({"tipo": "pedir_colaborador", "arquivo": caminho, "fila": fila_dialog})
-                colab = fila_dialog.get() # Bloqueia até a UI responder
-                if not colab: colab = "DESCONHECIDO"
-                dados["colaborador"] = colab
+                _fila_log.put({"tipo": "pedir_colaborador", "arquivo": caminho, "dados": dados, "fila": fila_dialog})
+                resp = fila_dialog.get() # Bloqueia até a UI responder
+                if resp: 
+                    dados.update(resp)
+                else:
+                    dados["colaborador"] = "DESCONHECIDO"
             else:
                 campos_req = {"setor": "Setor", "codigo_pedido": "Código do Pedido", "data": "Data"}
                 faltando = [k for k in campos_req.keys() if not dados.get(k)]
@@ -716,12 +906,10 @@ class MainWindow(ctk.CTk):
                     self._dialog_aberto = True
                     if item.get("tipo") == "pedir_colaborador":
                         arquivo = item["arquivo"]
+                        dados = item.get("dados", {})
                         fila_resp = item["fila"]
-                        nome = Path(arquivo).name
-                        dialog = ctk.CTkInputDialog(text=f"Etiquetagem detectada.\nQual o nome do Colaborador?\nArquivo: {nome}", title="Inserir Colaborador")
-                        res = dialog.get_input()
-                        fila_resp.put(res)
-                        self._dialog_aberto = False
+                        def _fechou(): self._dialog_aberto = False
+                        EtiquetagemWindow(self, arquivo, dados, self._cfg, fila_resp, ao_fechar=_fechou)
                     else:
                         arquivo = item["arquivo"]
                         dados = item["dados"]

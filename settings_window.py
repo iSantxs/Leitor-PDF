@@ -42,6 +42,7 @@ class SettingsWindow(ctk.CTkToplevel):
         self._v_entrada    = tk.StringVar(value=self._cfg.get("pasta_entrada", ""))
         self._v_saida      = tk.StringVar(value=self._cfg.get("pasta_comprovantes", ""))
         self._v_erros      = tk.StringVar(value=self._cfg.get("pasta_erros", ""))
+        self._v_etiq       = tk.StringVar(value=self._cfg.get("pasta_etiquetagem", ""))
         self._v_formato    = tk.StringVar(value=self._cfg.get("formato_nome_arquivo", "{pedido} {setor} {data}"))
         self._v_dpi        = tk.StringVar(value=str(self._cfg.get("dpi_ocr", 400)))
         self._v_idioma     = tk.StringVar(value=self._cfg.get("idioma_ocr", "por+eng"))
@@ -58,7 +59,9 @@ class SettingsWindow(ctk.CTkToplevel):
         self._v_padroes_setor  = tk.StringVar(value=_lista_para_texto(
             self._cfg["padroes"].get("setor", [])))
         self._v_padroes_data   = tk.StringVar(value=_lista_para_texto(
-            self._cfg["padroes"].get("data", [])))
+            self._cfg.get("padroes", {}).get("data", [])))
+        self._v_colaboradores  = tk.StringVar(value=_lista_para_texto(
+            self._cfg.get("colaboradores_etiquetagem", ["Nathan Barbosa", "Ithalo Dias", "Alex Junior", "Luigi Ribeiro", "Dimitri Reis"])))
 
         # Abreviações de setor como texto editável
         def _abrev_para_texto(dic): return "\n".join(f"{k}={v}" for k, v in dic.items())
@@ -85,10 +88,12 @@ class SettingsWindow(ctk.CTkToplevel):
 
         self._abas.add("📁 Pastas")
         self._abas.add("🔍 Padrões OCR")
+        self._abas.add("🏷️ Etiquetagem")
         self._abas.add("🔧 Avançado")
 
         self._aba_pastas(self._abas.tab("📁 Pastas"))
         self._aba_padroes(self._abas.tab("🔍 Padrões OCR"))
+        self._aba_etiquetagem(self._abas.tab("🏷️ Etiquetagem"))
         self._aba_avancado(self._abas.tab("🔧 Avançado"))
 
         rodape = ctk.CTkFrame(self, fg_color="transparent", height=60)
@@ -112,6 +117,8 @@ class SettingsWindow(ctk.CTkToplevel):
             "Pasta onde a impressora/scanner salva os PDFs.")
         self._campo_pasta_cfg(p, "📂 Pasta de Comprovantes (Raiz):", self._v_saida,
             "Raiz onde ficam as subpastas de cada setor.")
+        self._campo_pasta_cfg(p, "🏷️ Pasta de Etiquetagens:", self._v_etiq,
+            "Raiz onde os PDFs de Etiquetagem serão salvos.")
         self._campo_pasta_cfg(p, "⚠ Pasta de Arquivos com Erro:", self._v_erros,
             "Onde irão PDFs que não puderam ser identificados.\nVazio = subpasta 'Erros' automática.")
 
@@ -151,6 +158,13 @@ class SettingsWindow(ctk.CTkToplevel):
             
         self._campo_textbox(p, "🔄 Abreviações de Setores (Original=Abreviado):", self._v_abreviacoes,
             'Exemplo:\nunidade de internacao=UI\ntomografia litoral=TOMO')
+
+    def _aba_etiquetagem(self, parent):
+        p = ctk.CTkScrollableFrame(parent, fg_color="transparent")
+        p.pack(fill="both", expand=True, padx=16, pady=12)
+
+        self._campo_textbox(p, "👥 Colaboradores (um por linha):", self._v_colaboradores,
+            'Exemplo:\nNathan Barbosa\nIthalo Dias\nAlex Junior')
 
     def _aba_avancado(self, parent):
         p = ctk.CTkScrollableFrame(parent, fg_color="transparent")
@@ -264,10 +278,18 @@ class SettingsWindow(ctk.CTkToplevel):
             messagebox.showerror("Erro", "DPI deve ser um número inteiro (ex: 300).", parent=self)
             return
 
+        if len(padroes_lidos) >= 5:
+            linhas_colab = padroes_lidos[4]
+        else:
+            linhas_colab = [l.strip() for l in self._v_colaboradores.get().split('\n') if l.strip()]
+
         self._cfg.update({
+            "configurado":            True,
             "pasta_entrada":          self._v_entrada.get().strip(),
             "pasta_comprovantes":     self._v_saida.get().strip(),
             "pasta_erros":            self._v_erros.get().strip(),
+            "pasta_etiquetagem":      self._v_etiq.get().strip(),
+            "colaboradores_etiquetagem": linhas_colab,
             "formato_nome_arquivo":   self._v_formato.get().strip(),
             "dpi_ocr":                dpi,
             "idioma_ocr":             self._v_idioma.get().strip(),

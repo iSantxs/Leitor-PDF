@@ -106,11 +106,25 @@ def organizar_arquivo(
     
     # Lógica para Etiquetagem Especial
     if setor_lido == "ETIQUETAGEM":
-        # Formato: ETQ (NOME COLABORADOR) (DATA dd/mm/yy).pdf
-        # Aqui o codigo_pedido vai vir como "COMPROVANTE"
+        # Formato: ETQ (NOME COLABORADOR) (DATA YYYY-MM-DD).pdf
         nome_colab = dados.get("colaborador", "DESCONHECIDO")
-        novo_nome = f"ETQ {sanitizar(nome_colab)} {sanitizar(data.replace('/', '-'))}.pdf"
-        nome_pasta = "ETIQUETAGENS"
+        
+        # Converte data de dd/mm/yyyy para yyyy-mm-dd se necessário para o nome
+        data_s = sanitizar(data.replace('/', '-'))
+        novo_nome = f"ETQ {sanitizar(nome_colab)} {data_s}.pdf"
+        
+        # Pega a raiz de etiquetagem (se não configurada, usa a de comprovantes)
+        raiz_etiq = config.get("pasta_etiquetagem", "")
+        if not raiz_etiq:
+            raiz_etiq = pasta_comprovantes
+        else:
+            raiz_etiq = Path(raiz_etiq)
+            
+        ano, mes = _obter_ano_mes(data)
+        
+        # {Pasta selecionada pelo usuario}\{Nome do colaborador}\{Ano}\{Mes}\ETQ NOME DATA.pdf
+        pasta_setor = raiz_etiq / sanitizar(nome_colab) / ano / mes
+
     else:
         # Abreviar o setor lido (Para o arquivo PDF)
         setor_arquivo = _obter_abreviacao(setor_lido, abreviacoes)
@@ -125,12 +139,12 @@ def organizar_arquivo(
         formato = config.get("formato_nome_arquivo", "{pedido} {setor} {data}")
         novo_nome = formato.format(pedido=pedido_s, setor=setor_s, data=data_s) + ".pdf"
 
-    # Construção da árvore de pastas
-    if config.get("organizar_por_data", True):
-        ano, mes = _obter_ano_mes(data)
-        pasta_setor = pasta_comprovantes / ano / mes / sanitizar(nome_pasta)
-    else:
-        pasta_setor = pasta_comprovantes / sanitizar(nome_pasta)
+        # Construção da árvore de pastas
+        if config.get("organizar_por_data", True):
+            ano, mes = _obter_ano_mes(data)
+            pasta_setor = pasta_comprovantes / ano / mes / sanitizar(nome_pasta)
+        else:
+            pasta_setor = pasta_comprovantes / sanitizar(nome_pasta)
 
     pasta_setor.mkdir(parents=True, exist_ok=True)
 

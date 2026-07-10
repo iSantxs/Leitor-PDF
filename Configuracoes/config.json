@@ -1,8 +1,16 @@
 {
   "configurado": true,
-  "pasta_entrada": "C:/Users/Santxs/Desktop",
-  "pasta_comprovantes": "C:/Users/Santxs/Desktop",
+  "pasta_entrada": "C:/Users/Santxs/Desktop/All/Programação/Projetos/Arquivos para Teste/Comprovantes",
+  "pasta_comprovantes": "C:/Users/Santxs/Desktop/All/Programação/Projetos/Arquivos para Teste/Comprovantes",
   "pasta_erros": "C:/Users/Santxs/Desktop",
+  "pasta_etiquetagem": "C:/Users/Santxs/Desktop/All/Programação/Projetos/Arquivos para Teste/Comprovantes/Etiquetagem",
+  "colaboradores_etiquetagem": [
+    "Nathan Barbosa",
+    "Ithalo Dias",
+    "Alex Junior",
+    "Luigi Ribeiro",
+    "Dimitri Reis"
+  ],
   "padroes": {
     "codigo_pedido": [
       "Pedido:",
@@ -36,7 +44,6 @@
   "organizar_por_data": true,
   "abreviacoes_setor": {
     "farmacia- angra": "CAF",
-    "fármacia- angra": "CAF",
     "farmacia litoral": "CAF SET",
     "farmacia satelite pa- angra": "PA CAF",
     "unidades de internacao litoral": "UI",
@@ -65,5 +72,5 @@
     "ambulatorio litoral": "AMBU",
     "endoscopia litoral": "ENDO"
   },
-  "apagar_apos_escanear": true
+  "apagar_apos_escanear": false
 }

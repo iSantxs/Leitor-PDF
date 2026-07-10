@@ -146,7 +146,7 @@ def _extrair_modulos(texto_completo):
     if not match_data:
         match_data = re.search(r"\b(\d{2}/\d{2}/\d{2,4})\b", texto_completo)
     
-    freio_coluna = r"(?=\s{2,}|\n|\r|Nr\.|Usu[aá]rio|C[oó]d|Data|Hora)"
+    freio_coluna = r"(?=\s{2,}|\n|\r|Nr\.|Usu[aá]rio|C[oó]d|Data|Hora|Observa[çc][ãa]o)"
     match_setor = re.search(r"Desc\. Setor\s*:\s*(.*?)" + freio_coluna, texto_completo, re.IGNORECASE)
     match_estoque = re.search(r"Estoque Destino\s*\d*\s*(.*?)" + freio_coluna, texto_completo, re.IGNORECASE)
 

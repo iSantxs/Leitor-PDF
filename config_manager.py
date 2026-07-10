@@ -33,6 +33,14 @@ DEFAULT_CONFIG: Dict[str, Any] = {
     "pasta_entrada": "",                           # Onde o scanner salva os PDFs
     "pasta_comprovantes": "",                      # Raiz das pastas de setores
     "pasta_erros": "",                             # PDFs não identificados (vazio = auto)
+    "pasta_etiquetagem": "",                       # Raiz para salvar Etiquetagens
+    "colaboradores_etiquetagem": [
+        "Nathan Barbosa",
+        "Ithalo Dias",
+        "Alex Junior",
+        "Luigi Ribeiro",
+        "Dimitri Reis"
+    ],
     "padroes": {
         # ⚠️  AJUSTE ESSES RÓTULOS CONFORME O SEU COMPROVANTE
         # Eles devem ser o texto que aparece ANTES do dado no documento.
@@ -71,7 +79,6 @@ DEFAULT_CONFIG: Dict[str, Any] = {
     "organizar_por_data": True,
     "abreviacoes_setor": {
         "farmacia- angra": "CAF",
-        "fármacia- angra": "CAF",
         "farmacia litoral": "CAF SET",
         "farmacia satelite pa- angra": "PA CAF",
         "unidades de internacao litoral": "UI",
