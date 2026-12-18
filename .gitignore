@@ -5,11 +5,12 @@ publish/
 dist/
 build/
 .vs/
+.idea/
 *.user
 *.suo
 *.pdb
 
-# ===== Python =====
+# ===== Python (caso existam sobras locais) =====
 __pycache__/
 *.py[cod]
 *$py.class
@@ -28,7 +29,6 @@ cache/
 *.tmp
 *.bak
 orig_main.py
-organizar_projeto.bat
 
 # ===== Arquivos sensíveis / credenciais / chaves =====
 .env
