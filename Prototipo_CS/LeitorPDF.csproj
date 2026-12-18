@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows10.0.19041.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>LeitorPDF</AssemblyName>
+    <RootNamespace>LeitorPDF</RootNamespace>
+    <Version>2.1.0</Version>
+    <Company>Unimed Litoral</Company>
+    <Product>Leitor de PDF — Comprovantes e Etiquetagem</Product>
+    <ApplicationIcon Condition="Exists('logo.ico')">logo.ico</ApplicationIcon>
+    <ApplicationIcon Condition="!Exists('logo.ico') And Exists('..\logo.ico')">..\logo.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Tesseract" Version="5.2.0" />
+    <PackageReference Include="PdfPig" Version="0.1.16" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="logo.ico" Condition="Exists('logo.ico')">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="..\logo.ico" Condition="!Exists('logo.ico') And Exists('..\logo.ico')" Link="logo.ico">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>

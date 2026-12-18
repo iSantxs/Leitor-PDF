@@ -1,0 +1,44 @@
+# ===== Build / Compilação (.NET & VS) =====
+bin/
+obj/
+publish/
+dist/
+build/
+.vs/
+*.user
+*.suo
+*.pdb
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+venv/
+.venv/
+
+# ===== Dados locais, logs e temporários =====
+Configuracoes/
+**/Configuracoes/
+config.json
+tessdata/
+logs/
+cache/
+*.log
+*.tmp
+*.bak
+orig_main.py
+organizar_projeto.bat
+
+# ===== Arquivos sensíveis / credenciais / chaves =====
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.p12
+secrets.*
+*secret*
+*token*
+*credential*
+appsettings.*.json

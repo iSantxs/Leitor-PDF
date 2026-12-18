@@ -30,9 +30,13 @@ def _obter_ano_mes(data_str: str):
     try:
         partes = re.split(r'[-/_]', data_str)
         if len(partes) == 3:
-            mes = int(partes[1])
-            ano_str = partes[2]
-            ano = "20" + ano_str if len(ano_str) == 2 else ano_str
+            if len(partes[0]) == 4:
+                ano = partes[0]
+                mes = int(partes[1])
+            else:
+                ano_str = partes[2]
+                ano = "20" + ano_str if len(ano_str) == 2 else ano_str
+                mes = int(partes[1])
             if 1 <= mes <= 12:
                 return ano, MESES[mes - 1]
     except Exception:

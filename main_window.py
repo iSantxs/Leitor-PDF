@@ -16,7 +16,7 @@ from pathlib import Path
 import tkinter as tk
 import customtkinter as ctk
 
-from config_manager import carregar_config, config_valida, resource_path
+from config_manager import carregar_config, config_valida, resource_path, BASE_DIR
 from ocr_extractor import extrair_dados_pdf, tesseract_disponivel
 from file_organizer import organizar_arquivo
 from setup_wizard import SetupWizard
@@ -27,6 +27,7 @@ logger = logging.getLogger(__name__)
 
 # Fila para comunicação thread-safe entre OCR e GUI
 _fila_log = queue.Queue()
+_fila_dialogos = queue.Queue()
 _lock_contadores = threading.Lock()  # Protege incrementos paralelos dos contadores
 
 # Cores Light Theme
@@ -55,12 +56,7 @@ def _configurar_logging():
     logger.addHandler(handler)
     logger.setLevel(logging.INFO)
 
-    import sys
-    if getattr(sys, 'frozen', False):
-        base_dir = Path(sys.executable).parent / "Configuracoes"
-    else:
-        base_dir = Path(__file__).parent / "Configuracoes"
-    log_dir = base_dir / "logs"
+    log_dir = BASE_DIR / "logs"
     log_dir.mkdir(parents=True, exist_ok=True)
     file_handler = logging.FileHandler(log_dir / "processados.log", encoding="utf-8")
     file_handler.setFormatter(logging.Formatter("%(asctime)s  %(levelname)s  %(message)s"))
@@ -113,7 +109,7 @@ class EtiquetagemWindow(ctk.CTkToplevel):
         right_frame = ctk.CTkFrame(main_frame, width=400, fg_color="transparent")
         right_frame.pack(side="right", fill="y", padx=10)
         
-        nome_arq = __import__('pathlib').Path(caminho_arquivo).name
+        nome_arq = Path(caminho_arquivo).name
         ctk.CTkLabel(right_frame, text="🏷️ Registro de Etiquetagem", font=ctk.CTkFont("Segoe UI", 18, "bold"), text_color="#008a4f").pack(pady=(10,5))
         
         lbl_nome = ctk.CTkLabel(right_frame, text=f"Arquivo: {nome_arq}", font=ctk.CTkFont("Segoe UI", 12), text_color="#7f8c8d", wraplength=380)
@@ -156,7 +152,7 @@ class EtiquetagemWindow(ctk.CTkToplevel):
                     self.entry_data.insert(0, f"{parts[2]}/{parts[1]}/{parts[0]}")
                 else:
                     self.entry_data.insert(0, dt)
-            except:
+            except Exception:
                 self.entry_data.insert(0, self._dados["data"])
             
         btn_calendario = ctk.CTkButton(
@@ -475,6 +471,7 @@ class MainWindow(ctk.CTk):
 
         self._construir_ui()
         self._atualizar_fila_periodicamente()
+        self._processar_fila_dialogos()
 
         self.after(200, self._verificar_inicio)
 
@@ -561,10 +558,17 @@ class MainWindow(ctk.CTk):
         
         def _carregar_logo():
             try:
-                url_logo = "https://www.unimedvr.com.br/litoral/img/logo-nova.png" 
-                resposta = requests.get(url_logo, timeout=5)
-                raw_img = Image.open(io.BytesIO(resposta.content))
+                cache_dir = BASE_DIR / "cache"
+                cache_dir.mkdir(exist_ok=True)
+                logo_path = cache_dir / "logo.png"
                 
+                if not logo_path.exists():
+                    url_logo = "https://www.unimedvr.com.br/litoral/img/logo-nova.png" 
+                    resposta = requests.get(url_logo, timeout=5)
+                    with open(logo_path, "wb") as f:
+                        f.write(resposta.content)
+                        
+                raw_img = Image.open(logo_path)
                 nova_largura = 140
                 proporcao = (nova_largura / float(raw_img.size[0]))
                 nova_altura = int((float(raw_img.size[1]) * float(proporcao)))
@@ -690,9 +694,9 @@ class MainWindow(ctk.CTk):
     def _carregar_historico(self):
         import sys
         if getattr(sys, 'frozen', False):
-            base_dir = Path(sys.executable).parent / "Configuracoes"
+            base_dir = BASE_DIR
         else:
-            base_dir = Path(__file__).parent / "Configuracoes"
+            base_dir = BASE_DIR
         log_path = base_dir / "logs" / "processados.log"
         if log_path.exists():
             try:
@@ -711,9 +715,9 @@ class MainWindow(ctk.CTk):
         
         import sys
         if getattr(sys, 'frozen', False):
-            base_dir = Path(sys.executable).parent / "Configuracoes"
+            base_dir = BASE_DIR
         else:
-            base_dir = Path(__file__).parent / "Configuracoes"
+            base_dir = BASE_DIR
         log_path = base_dir / "logs" / "processados.log"
         try: log_path.write_text("", encoding="utf-8")
         except Exception: pass
@@ -766,6 +770,8 @@ class MainWindow(ctk.CTk):
 
     def _verificar_trava(self, caminho: str) -> bool:
         """Testa se o arquivo esta sendo escrito pelo scanner."""
+        if not Path(caminho).exists():
+            return False
         max_tentativas = 5
         for _ in range(max_tentativas):
             try:
@@ -801,7 +807,7 @@ class MainWindow(ctk.CTk):
                 if resp: 
                     dados.update(resp)
                 else:
-                    dados["colaborador"] = "DESCONHECIDO"
+                    raise ValueError("Etiquetagem cancelada pelo usuário.")
             else:
                 campos_req = {"setor": "Setor", "codigo_pedido": "Código do Pedido", "data": "Data"}
                 faltando = [k for k in campos_req.keys() if not dados.get(k)]
@@ -812,8 +818,10 @@ class MainWindow(ctk.CTk):
                     except queue.Empty:
                         # Janela fechou sem resposta (crash ou timeout) → trata como cancelado
                         resp = None
-                    if resp:  # dicionario preenchido
+                    if resp:
                         dados.update(resp)
+                    else:
+                        raise ValueError("Correção manual cancelada pelo usuário.")
             
             resultado = organizar_arquivo(caminho, dados, self._cfg)
 
@@ -835,6 +843,7 @@ class MainWindow(ctk.CTk):
             _fila_log.put({"tipo": "log", "msg": f"❌ Erro: {exc}", "nivel": "ERROR"})
             with _lock_contadores:
                 self._contadores["erro"] += 1
+                self._contadores["total"] += 1
             
             try:
                 import shutil
@@ -889,6 +898,25 @@ class MainWindow(ctk.CTk):
     def _log_gui(self, msg: str, nivel: str = "info"):
         _fila_log.put({"tipo": "log", "msg": msg, "nivel": nivel.upper()})
 
+
+    def _processar_fila_dialogos(self):
+        if not getattr(self, "_dialog_aberto", False):
+            try:
+                item = _fila_dialogos.get_nowait()
+                self._dialog_aberto = True
+                arquivo = item["arquivo"]
+                dados = item.get("dados", {})
+                fila_resp = item["fila"]
+                def _fechou(): self._dialog_aberto = False
+                
+                if item.get("tipo") == "pedir_colaborador":
+                    EtiquetagemWindow(self, arquivo, dados, self._cfg, fila_resp, ao_fechar=_fechou)
+                else:
+                    CorrecaoManualWindow(self, arquivo, dados, self._cfg, fila_resp, ao_fechar=_fechou)
+            except queue.Empty:
+                pass
+        self.after(200, self._processar_fila_dialogos)
+
     def _atualizar_fila_periodicamente(self):
         CORES = {"SUCESSO": C_PRIMARY, "INFO": C_TEXT_MUTED, "WARNING": "#e67e22", "ERROR": "#e74c3c"}
         try:
@@ -899,23 +927,7 @@ class MainWindow(ctk.CTk):
                     self._card_sucesso.configure(text=str(c["sucesso"]))
                     self._card_erro.configure(text=str(c["erro"]))
                 elif item.get("tipo") in ("pedir_colaborador", "pedir_correcao_manual"):
-                    if getattr(self, "_dialog_aberto", False):
-                        _fila_log.put(item)
-                        break
-                        
-                    self._dialog_aberto = True
-                    if item.get("tipo") == "pedir_colaborador":
-                        arquivo = item["arquivo"]
-                        dados = item.get("dados", {})
-                        fila_resp = item["fila"]
-                        def _fechou(): self._dialog_aberto = False
-                        EtiquetagemWindow(self, arquivo, dados, self._cfg, fila_resp, ao_fechar=_fechou)
-                    else:
-                        arquivo = item["arquivo"]
-                        dados = item["dados"]
-                        fila_resp = item["fila"]
-                        def _fechou(): self._dialog_aberto = False
-                        CorrecaoManualWindow(self, arquivo, dados, self._cfg, fila_resp, ao_fechar=_fechou)
+                    _fila_dialogos.put(item)
                 elif item.get("tipo") == "log":
                     msg = item.get("msg", "")
                     nivel = item.get("nivel", "INFO").upper()

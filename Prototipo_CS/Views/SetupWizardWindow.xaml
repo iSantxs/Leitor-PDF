@@ -1,0 +1,137 @@
+<Window x:Class="LeitorPDF.Views.SetupWizardWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Configuração Inicial — Leitor de PDF"
+        Width="640" Height="560"
+        ResizeMode="NoResize"
+        WindowStartupLocation="CenterOwner"
+        Background="{StaticResource BrushBg}">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="76" />
+            <RowDefinition Height="4" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="68" />
+        </Grid.RowDefinitions>
+
+        <!-- Header -->
+        <Border Grid.Row="0" Background="{StaticResource BrushSurface}" BorderBrush="{StaticResource BrushBorder}" BorderThickness="0,0,0,1">
+            <DockPanel Margin="24,0">
+                <TextBlock Text="⚙  Configuração Inicial"
+                           FontSize="20" FontWeight="Bold"
+                           Foreground="{StaticResource BrushPrimary}"
+                           VerticalAlignment="Center" />
+                <TextBlock x:Name="TxtEtapaIndicador"
+                           Text="Etapa 1 de 3"
+                           FontSize="13"
+                           Foreground="{StaticResource BrushTextMuted}"
+                           HorizontalAlignment="Right"
+                           VerticalAlignment="Center" />
+            </DockPanel>
+        </Border>
+
+        <!-- ProgressBar -->
+        <ProgressBar x:Name="ProgressEtapa" Grid.Row="1" Minimum="0" Maximum="3" Value="1"
+                     Background="#E1E8E4" Foreground="{StaticResource BrushPrimary}" BorderThickness="0" />
+
+        <!-- Conteúdo das Etapas -->
+        <Grid Grid.Row="2" Margin="30,24">
+            <!-- Etapa 1: Boas-vindas -->
+            <StackPanel x:Name="PanelEtapa1" Visibility="Visible">
+                <TextBlock Text="Bem-vindo ao Leitor de PDF! 👋"
+                           FontSize="20" FontWeight="Bold"
+                           Foreground="{StaticResource BrushPrimary}" Margin="0,0,0,12" />
+                <TextBlock Text="Este assistente irá configurar o programa em 2 passos simples."
+                           FontSize="14" Foreground="{StaticResource BrushText}" Margin="0,0,0,18" />
+
+                <Border Style="{StaticResource CardBorderStyle}" Padding="18">
+                    <StackPanel>
+                        <TextBlock Text="O que o programa faz:" FontWeight="SemiBold" FontSize="14" Foreground="{StaticResource BrushText}" Margin="0,0,0,12" />
+                        <TextBlock Text="📥  Monitora em tempo real a pasta onde o scanner salva os PDFs" FontSize="13" Foreground="{StaticResource BrushText}" Margin="0,0,0,10" />
+                        <TextBlock Text="🔍  Lê os comprovantes e folhas de etiquetagem automaticamente via OCR" FontSize="13" Foreground="{StaticResource BrushText}" Margin="0,0,0,10" />
+                        <TextBlock Text="📂  Renomeia e organiza por Ano, Mês e Setor / Colaborador" FontSize="13" Foreground="{StaticResource BrushText}" Margin="0,0,0,10" />
+                        <TextBlock Text="🔔  Notifica no Windows quando um arquivo é processado" FontSize="13" Foreground="{StaticResource BrushText}" />
+                    </StackPanel>
+                </Border>
+
+                <TextBlock Text="💡 Você poderá alterar qualquer configuração depois pelo menu Configurações."
+                           FontSize="12.5" Foreground="{StaticResource BrushPrimary}" Margin="0,18,0,0" />
+            </StackPanel>
+
+            <!-- Etapa 2: Pasta de Entrada -->
+            <StackPanel x:Name="PanelEtapa2" Visibility="Collapsed">
+                <TextBlock Text="📥  Pasta de Entrada do Scanner"
+                           FontSize="18" FontWeight="Bold"
+                           Foreground="{StaticResource BrushPrimary}" Margin="0,0,0,6" />
+                <TextBlock Text="Selecione a pasta onde a impressora/scanner salva os PDFs automaticamente."
+                           FontSize="13" Foreground="{StaticResource BrushTextMuted}" TextWrapping="Wrap" Margin="0,0,0,22" />
+
+                <Border Style="{StaticResource CardBorderStyle}" Padding="18">
+                    <StackPanel>
+                        <TextBlock Text="Pasta de Entrada *" FontWeight="SemiBold" FontSize="13" Foreground="{StaticResource BrushText}" Margin="0,0,0,8" />
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="10" />
+                                <ColumnDefinition Width="Auto" />
+                            </Grid.ColumnDefinitions>
+                            <TextBox x:Name="TxtPastaEntrada" Style="{StaticResource ModernTextBox}" Height="38" />
+                            <Button Grid.Column="2" Content="Procurar..." Style="{StaticResource PrimaryButton}" Height="38" Click="BtnProcurarEntrada_Click" />
+                        </Grid>
+                    </StackPanel>
+                </Border>
+            </StackPanel>
+
+            <!-- Etapa 3: Pasta de Saída & Erros -->
+            <StackPanel x:Name="PanelEtapa3" Visibility="Collapsed">
+                <TextBlock Text="📂  Pastas de Destino"
+                           FontSize="18" FontWeight="Bold"
+                           Foreground="{StaticResource BrushPrimary}" Margin="0,0,0,6" />
+                <TextBlock Text="Selecione a pasta raiz onde ficam os comprovantes organizados por setor e (opcionalmente) a pasta para arquivos com erro."
+                           FontSize="13" Foreground="{StaticResource BrushTextMuted}" TextWrapping="Wrap" Margin="0,0,0,18" />
+
+                <Border Style="{StaticResource CardBorderStyle}" Padding="18" Margin="0,0,0,14">
+                    <StackPanel>
+                        <TextBlock Text="Pasta de Comprovantes *" FontWeight="SemiBold" FontSize="13" Foreground="{StaticResource BrushText}" Margin="0,0,0,6" />
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="10" />
+                                <ColumnDefinition Width="Auto" />
+                            </Grid.ColumnDefinitions>
+                            <TextBox x:Name="TxtPastaComprovantes" Style="{StaticResource ModernTextBox}" Height="38" />
+                            <Button Grid.Column="2" Content="Procurar..." Style="{StaticResource PrimaryButton}" Height="38" Click="BtnProcurarComprovantes_Click" />
+                        </Grid>
+                    </StackPanel>
+                </Border>
+
+                <Border Style="{StaticResource CardBorderStyle}" Padding="18">
+                    <StackPanel>
+                        <TextBlock Text="Pasta de Erros (opcional)" FontWeight="SemiBold" FontSize="13" Foreground="{StaticResource BrushText}" Margin="0,0,0,2" />
+                        <TextBlock Text="Se vazio, será criada automaticamente a subpasta 'Erros' dentro de Comprovantes."
+                                   FontSize="11.5" Foreground="{StaticResource BrushTextMuted}" Margin="0,0,0,8" />
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="10" />
+                                <ColumnDefinition Width="Auto" />
+                            </Grid.ColumnDefinitions>
+                            <TextBox x:Name="TxtPastaErros" Style="{StaticResource ModernTextBox}" Height="38" />
+                            <Button Grid.Column="2" Content="Procurar..." Style="{StaticResource SecondaryButton}" Height="38" Click="BtnProcurarErros_Click" />
+                        </Grid>
+                    </StackPanel>
+                </Border>
+            </StackPanel>
+        </Grid>
+
+        <!-- Rodapé -->
+        <Border Grid.Row="3" Background="{StaticResource BrushSurface}" BorderBrush="{StaticResource BrushBorder}" BorderThickness="0,1,0,0">
+            <DockPanel Margin="24,0">
+                <Button x:Name="BtnVoltar" Content="← Voltar" Style="{StaticResource SecondaryButton}"
+                        Width="120" Height="40" IsEnabled="False" Click="BtnVoltar_Click" />
+                <Button x:Name="BtnAvancar" Content="Começar →" Style="{StaticResource PrimaryButton}"
+                        MinWidth="150" Height="40" HorizontalAlignment="Right" Click="BtnAvancar_Click" />
+            </DockPanel>
+        </Border>
+    </Grid>
+</Window>

@@ -302,6 +302,10 @@ class SetupWizard(ctk.CTkToplevel):
         self.config_dados["pasta_comprovantes"] = self._pasta_comprovantes.get().strip()
         self.config_dados["pasta_erros"] = self._pasta_erros.get().strip()
         self.config_dados["configurado"] = True
+        if "apagar_apos_escanear" not in self.config_dados:
+            self.config_dados["apagar_apos_escanear"] = True
+        if "organizar_por_data" not in self.config_dados:
+            self.config_dados["organizar_por_data"] = True
         salvar_config(self.config_dados)
 
         self.destroy()

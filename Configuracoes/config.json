@@ -1,9 +1,9 @@
 {
   "configurado": true,
-  "pasta_entrada": "C:/Users/Santxs/Desktop/All/Programação/Projetos/Arquivos para Teste/Comprovantes",
-  "pasta_comprovantes": "C:/Users/Santxs/Desktop/All/Programação/Projetos/Arquivos para Teste/Comprovantes",
+  "pasta_entrada": "C:/Users/Santxs/Desktop/All/Programação/Projetos/Arquivos para Teste",
+  "pasta_comprovantes": "C:/Users/Santxs/Desktop/All/Programação/Projetos/Arquivos para Teste",
   "pasta_erros": "C:/Users/Santxs/Desktop",
-  "pasta_etiquetagem": "C:/Users/Santxs/Desktop/All/Programação/Projetos/Arquivos para Teste/Comprovantes/Etiquetagem",
+  "pasta_etiquetagem": "C:/Users/Santxs/Desktop/All/Programação/Projetos/Arquivos para Teste",
   "colaboradores_etiquetagem": [
     "Nathan Barbosa",
     "Ithalo Dias",
@@ -72,5 +72,5 @@
     "ambulatorio litoral": "AMBU",
     "endoscopia litoral": "ENDO"
   },
-  "apagar_apos_escanear": false
+  "apagar_apos_escanear": true
 }
